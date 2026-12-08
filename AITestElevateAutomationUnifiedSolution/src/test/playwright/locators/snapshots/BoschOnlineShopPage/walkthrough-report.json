@@ -1,0 +1,64 @@
+{
+  "page": "BoschOnlineShopPage",
+  "baseUrl": "https://www.bosch-home.in/",
+  "testCase": "TC_0001",
+  "totalSteps": 28,
+  "capturedSteps": 6,
+  "captured": [
+    {
+      "step": 1,
+      "file": "01-accept-all.json",
+      "url": "https://www.bosch-home.in/en",
+      "candidates": 188
+    },
+    {
+      "step": 2,
+      "file": "02-home-appliances.json",
+      "url": "https://www.bosch-home.in/en",
+      "candidates": 173
+    },
+    {
+      "step": 3,
+      "file": "03-search.json",
+      "url": "https://www.bosch-home.in/en",
+      "candidates": 173
+    },
+    {
+      "step": 4,
+      "file": "04-search.json",
+      "url": "https://www.bosch-home.in/en",
+      "candidates": 203
+    },
+    {
+      "step": 5,
+      "file": "05-add-to-cart.json",
+      "url": "https://www.bosch-home.in/en/search?term=Series+6+washing+machine&empathyOrigin=search_box&tab=shop",
+      "candidates": 434
+    },
+    {
+      "step": 6,
+      "file": "06-upgrade-your-product.json",
+      "url": "https://www.bosch-home.in/en/search?term=Series+6+washing+machine&empathyOrigin=search_box&tab=shop",
+      "candidates": 434
+    }
+  ],
+  "failures": [
+    {
+      "step": 7,
+      "method": "clickContinueToCart",
+      "elementName": "Continue to cart",
+      "triedNames": [
+        "Continue to cart"
+      ],
+      "phase": "interact",
+      "error": "ELEMENT_NOT_FOUND_LIVE",
+      "hint": "Add the site's wording for \"Continue to cart\" to BoschOnlineShop.aliases.json and re-run."
+    }
+  ],
+  "blockedAt": {
+    "step": 7,
+    "method": "clickContinueToCart",
+    "elementName": "Continue to cart"
+  },
+  "walkedAt": "2026-09-30T10:12:09.278Z"
+}

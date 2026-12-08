@@ -1,0 +1,59 @@
+{
+  "TC_0001": {
+  },
+  "TC_0002": {
+  },
+  "TC_0003": {
+    "postCode": "500008"
+  },
+  "TC_0004": {
+    "postCode": "500008",
+    "title": "Mr",
+    "firstName": "Test",
+    "lastName": "Name",
+    "houseNumber": "12",
+    "building": "2",
+    "streetName": "Test Street",
+    "selectIfCommercialLiftIsAvailable": "Yes",
+    "pleaseSelectYourStateOrRegion": "Andaman & Nicobar",
+    "floorNumber": "1",
+    "city": "TestCity",
+    "mobileNumber": "7992191882",
+    "email": "test@gmail.com"
+  },
+  "TC_0005": {
+    "postCode": "500008",
+    "title": "Mr",
+    "firstName": "Test",
+    "lastName": "Name",
+    "houseNumber": "12",
+    "building": "2",
+    "streetName": "Test Street",
+    "selectIfCommercialLiftIsAvailable": "Yes",
+    "pleaseSelectYourStateOrRegion": "Andaman & Nicobar",
+    "floorNumber": "1",
+    "city": "TestCity",
+    "mobileNumber": "7992191882",
+    "email": "test@gmail.com"
+  },
+  "TC_0006": {
+    "postCode": "580023"
+  },
+  "TC_0007": {
+    "postCode": "500008",
+    "title": "Mr",
+    "firstName": "Test",
+    "lastName": "Name",
+    "houseNumber": "12",
+    "building": "2",
+    "streetName": "Test Street",
+    "selectIfCommercialLiftIsAvailable": "Yes",
+    "pleaseSelectYourStateOrRegion": "Andaman & Nicobar",
+    "floorNumber": "1",
+    "city": "TestCity",
+    "mobileNumber": "7992191882",
+    "email": "test@gmail.com"
+  },
+  "TC_0008": {
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "page": "BoschOnlineShopPage",
+  "baseUrl": "https://www.bosch-home.in/",
+  "generatedAt": "2026-09-30T12:23:04.704826400+05:30",
+  "methods": [
+    {
+      "order": 1,
+      "method": "clickAcceptAll",
+      "action": "click",
+      "elementName": "Accept all",
+      "locator": "acceptAllButton",
+      "role": "button",
+      "requiresValue": false
+    },
+    {
+      "order": 2,
+      "method": "verifyHomeAppliancesPageIsDisplayed",
+      "action": "verifyPage",
+      "elementName": "Home Appliances",
+      "locator": "homeAppliancesPageHeading",
+      "role": "heading",
+      "requiresValue": false
+    },
+    {
+      "order": 3,
+      "method": "clickSearch",
+      "action": "click",
+      "elementName": "Search",
+      "locator": "searchButton",
+      "role": "button",
+      "requiresValue": false
+    },
+    {
+      "order": 4,
+      "method": "searchForProduct",
+      "action": "search",
+      "elementName": "Search",
+      "locator": "searchInput",
+      "role": "searchbox",
+      "requiresValue": true
+    },
+    {
+      "order": 5,
+      "method": "addProductToCart",
+      "action": "addToCart",
+      "elementName": "Add to cart",
+      "locator": "addToCartButton",
+      "role": "button",
+      "requiresValue": true
+    },
+    {
+      "order": 6,
+      "method": "verifyUpgradeYourProductPageIsDisplayed",
+      "action": "verifyPage",
+      "elementName": "Upgrade your product",
+      "locator": "upgradeYourProductPageHeading",
+      "role": "heading",
+      "requiresValue": false
+    },
+    {
+      "order": 7,
+      "method": "clickContinueToCart",
+      "action": "click",
+      "elementName": "Continue to cart",
+      "locator": "continueToCartButton",
+      "role": "button",
+      "requiresValue": false
+    },
+    {
+      "order": 8,
+      "method": "verifyYourLocationPageIsDisplayed",
+      "action": "verifyPage",
+      "elementName": "Your location",
+      "locator": "yourLocationPageHeading",
+      "role": "heading",
+      "requiresValue": false
+    },
+    {
+      "order": 9,
+      "method": "enterPostCode",
+      "action": "enterText",
+      "elementName": "Post Code",
+      "locator": "postCodeInput",
+      "role": "textbox",
+      "requiresValue": true
+    },
+    {
+      "order": 10,
+      "method": "clickApplyPinCode",
+      "action": "click",
+      "elementName": "Apply pin code",
+      "locator": "applyPinCodeButton",
+      "role": "button",
+      "requiresValue": false
+    },
+    {
+      "order": 11,
+      "method": "clickContinueToCheckout",
+      "action": "click",
+      "elementName": "Continue to Checkout",
+      "locator": "continueToCheckoutButton",
+      "role": "button",
+      "requiresValue": false
+    },
+    {
+      "order": 12,
+      "method": "verifyShippingInformationPageIsDisplayed",
+      "action": "verifyPage",
+      "elementName": "Shipping Information",
+      "locator": "shippingInformationPageHeading",
+      "role": "heading",
+      "requiresValue": false
+    },
+    {
+      "order": 13,
+      "method": "selectTitle",
+      "action": "selectDropdown",
+      "elementName": "Title",
+      "locator": "titleDropdown",
+      "role": "combobox",
+      "requiresValue": true
+    },
+    {
+      "order": 14,
+      "method": "enterFirstName",
+      "action": "enterText",
+      "elementName": "First Name",
+      "locator": "firstNameInput",
+      "role": "textbox",
+      "requiresValue": true
+    },
+    {
+      "order": 15,
+      "method": "enterLastName",
+      "action": "enterText",
+      "elementName": "Last Name",
+      "locator": "lastNameInput",
+      "role": "textbox",
+      "requiresValue": true
+    },
+    {
+      "order": 16,
+      "method": "enterHouseNumber",
+      "action": "enterText",
+      "elementName": "House Number",
+      "locator": "houseNumberInput",
+      "role": "textbox",
+      "requiresValue": true
+    },
+    {
+      "order": 17,
+      "method": "enterBuilding",
+      "action": "enterText",
+      "elementName": "Building",
+      "locator": "buildingInput",
+      "role": "textbox",
+      "requiresValue": true
+    },
+    {
+      "order": 18,
+      "method": "enterStreetName",
+      "action": "enterText",
+      "elementName": "Street Name",
+      "locator": "streetNameInput",
+      "role": "textbox",
+      "requiresValue": true
+    },
+    {
+      "order": 19,
+      "method": "selectSelectIfCommercialLiftIsAvailable",
+      "action": "selectDropdown",
+      "elementName": "Select if commercial lift is available",
+      "locator": "selectIfCommercialLiftIsAvailableDropdown",
+      "role": "combobox",
+      "requiresValue": true
+    },
+    {
+      "order": 20,
+      "method": "selectPleaseSelectYourStateOrRegion",
+      "action": "selectDropdown",
+      "elementName": "Please select your state or region",
+      "locator": "pleaseSelectYourStateOrRegionDropdown",
+      "role": "combobox",
+      "requiresValue": true
+    },
+    {
+      "order": 21,
+      "method": "enterFloorNumber",
+      "action": "enterText",
+      "elementName": "Floor number",
+      "locator": "floorNumberInput",
+      "role": "textbox",
+      "requiresValue": true
+    },
+    {
+      "order": 22,
+      "method": "enterCity",
+      "action": "enterText",
+      "elementName": "City",
+      "locator": "cityInput",
+      "role": "textbox",
+      "requiresValue": true
+    },
+    {
+      "order": 23,
+      "method": "enterMobileNumber",
+      "action": "enterText",
+      "elementName": "Mobile number",
+      "locator": "mobileNumberInput",
+      "role": "textbox",
+      "requiresValue": true
+    },
+    {
+      "order": 24,
+      "method": "enterEmail",
+      "action": "enterText",
+      "elementName": "Email",
+      "locator": "emailInput",
+      "role": "textbox",
+      "requiresValue": true
+    },
+    {
+      "order": 25,
+      "method": "clickSave",
+      "action": "click",
+      "elementName": "Save",
+      "locator": "saveButton",
+      "role": "button",
+      "requiresValue": false
+    },
+    {
+      "order": 26,
+      "method": "verifyDeliveryInformationPageIsDisplayed",
+      "action": "verifyPage",
+      "elementName": "Delivery Information",
+      "locator": "deliveryInformationPageHeading",
+      "role": "heading",
+      "requiresValue": false
+    },
+    {
+      "order": 27,
+      "method": "clickContinue",
+      "action": "click",
+      "elementName": "Continue",
+      "locator": "continueButton",
+      "role": "button",
+      "requiresValue": false
+    },
+    {
+      "order": 28,
+      "method": "verifyPleaseEnterYourPaymentInformationPageIsDisplayed",
+      "action": "verifyPage",
+      "elementName": "Please enter your payment information",
+      "locator": "pleaseEnterYourPaymentInformationPageHeading",
+      "role": "heading",
+      "requiresValue": false
+    }
+  ]
+}

@@ -1,0 +1,564 @@
+- generic [active] [ref=f13e1]:
+  - link "Skip to content" [ref=f13e2] [cursor=pointer]:
+    - /url: "#content"
+  - generic [ref=f13e3]:
+    - banner [ref=f13e4]:
+      - generic [ref=f13e6]:
+        - link "BOSCH" [ref=f13e8] [cursor=pointer]:
+          - /url: /en
+          - img [ref=f13e9]:
+            - img "Bosch Logo_master" [ref=f13e10]
+        - generic [ref=f13e20]: Home Appliances
+        - generic [ref=f13e22]:
+          - button "Open navigation menu" [ref=f13e23] [cursor=pointer]
+          - generic [ref=f13e29]:
+            - link "Products" [ref=f13e30] [cursor=pointer]:
+              - /url: /products
+            - link "Offers" [ref=f13e31] [cursor=pointer]:
+              - /url: /en
+            - link "Service" [ref=f13e32] [cursor=pointer]:
+              - /url: /en/services
+            - link "Experience Bosch" [ref=f13e33] [cursor=pointer]:
+              - /url: /experience-bosch
+            - link "The All-Black Series" [ref=f13e34] [cursor=pointer]:
+              - /url: /all-black-series
+        - generic [ref=f13e36]:
+          - generic [ref=f13e39]:
+            - link "Search" [ref=f13e40]:
+              - emphasis [ref=f13e41] [cursor=pointer]: 
+            - text:        
+          - link "shopping cart with items" [ref=f13e43] [cursor=pointer]:
+            - /url: https://www.bosch-home.in/en/checkout/cart
+            - generic [ref=f13e44]: 
+            - generic [ref=f13e45]: "0"
+      - navigation "header main navigation" [ref=f13e47]:
+        - generic [ref=f13e48]:
+          - generic [ref=f13e50]:
+            - link "India" [ref=f13e54] [cursor=pointer]:
+              - /url: https://www.bosch-home.com/
+              - generic [ref=f13e55]:
+                - generic [ref=f13e56]: 
+                - generic "India" [ref=f13e59]
+            - button "Products " [ref=f13e60] [cursor=pointer]:
+              - generic [ref=f13e61]: Products
+              - text: 
+            - link "Offers" [ref=f13e62] [cursor=pointer]:
+              - /url: /en
+            - button "Service " [ref=f13e64] [cursor=pointer]:
+              - generic [ref=f13e65]: Service
+              - text: 
+            - button "Experience Bosch " [ref=f13e66] [cursor=pointer]:
+              - generic [ref=f13e67]: Experience Bosch
+              - text: 
+            - link "The All-Black Series" [ref=f13e68] [cursor=pointer]:
+              - /url: /all-black-series
+            - button "MyBosch " [ref=f13e70] [cursor=pointer]:
+              - generic [ref=f13e71]: MyBosch
+              - text: 
+            - generic [ref=f13e72]:
+              - link " Dealer Locator" [ref=f13e73] [cursor=pointer]:
+                - /url: /dealer-locator
+                - generic [ref=f13e74]: 
+                - generic [ref=f13e75]: Dealer Locator
+              - link "Bosch corporate " [ref=f13e76] [cursor=pointer]:
+                - /url: http://www.boschindia.com/en/in/startpage_5/country-landingpage.php
+                - generic [ref=f13e77]: Bosch corporate
+                - text: 
+              - link "Find your dealer " [ref=f13e78] [cursor=pointer]:
+                - /url: /dealer-locator
+                - generic [ref=f13e79]: Find your dealer
+                - text: 
+              - link "Press " [ref=f13e80] [cursor=pointer]:
+                - /url: /press
+                - generic [ref=f13e81]: Press
+                - text: 
+              - link "Contact Us " [ref=f13e82] [cursor=pointer]:
+                - /url: /service/contact-and-info/contact-form-general
+                - generic [ref=f13e83]: Contact Us
+                - text: 
+          - generic [ref=f13e84]:
+            - text:             
+            - generic [ref=f13e85]:
+              - generic [ref=f13e86]:
+                - text: 
+                - link [ref=f13e87] [cursor=pointer]:
+                  - /url: /experience-bosch
+                  - paragraph [ref=f13e88]: Experience Bosch
+              - button "Bosch Experience centre " [ref=f13e89] [cursor=pointer]:
+                - generic [ref=f13e90]: Bosch Experience centre
+                - text: 
+              - button "Living with Bosch " [ref=f13e91] [cursor=pointer]:
+                - generic [ref=f13e92]: Living with Bosch
+                - text: 
+              - link "Overview" [ref=f13e93] [cursor=pointer]:
+                - /url: /en
+              - link "Sustainability" [ref=f13e95] [cursor=pointer]:
+                - /url: /experience-bosch/sustainability
+              - link "History" [ref=f13e97] [cursor=pointer]:
+                - /url: /experience-bosch/history
+              - link "Awards" [ref=f13e99] [cursor=pointer]:
+                - /url: /experience-bosch/awards
+              - link "Outlets" [ref=f13e101] [cursor=pointer]:
+                - /url: /experience-bosch/outlets
+              - link "KIP What to consider" [ref=f13e103] [cursor=pointer]:
+                - /url: /experience-bosch/kitchen-planning-tips
+              - link "Brochures" [ref=f13e105] [cursor=pointer]:
+                - /url: /experience-bosch/brochures
+              - link "Innovations" [ref=f13e107] [cursor=pointer]:
+                - /url: /experience-bosch/innovations
+              - link "Connected Appliances" [ref=f13e109] [cursor=pointer]:
+                - /url: /experience-bosch/home-connect
+              - link "Kitchen Advisor" [ref=f13e111] [cursor=pointer]:
+                - /url: /experience-bosch/kitchen-advisor
+            - text: 
+          - generic [ref=f13e113]:             
+          - text:                                         
+    - navigation "breadcrumb navigation" [ref=f13e116]:
+      - link "Home" [ref=f13e117] [cursor=pointer]:
+        - /url: /en
+        - generic [ref=f13e118]: 
+      - generic [ref=f13e119]:
+        - generic [ref=f13e120]:
+          - generic [ref=f13e121]: 
+          - link "Experience Bosch" [ref=f13e122] [cursor=pointer]:
+            - /url: /experience-bosch
+        - generic [ref=f13e123]:
+          - generic [ref=f13e124]: 
+          - generic [ref=f13e125]: Outlets
+    - generic [ref=f13e126]:
+      - heading "Outlets" [level=1] [ref=f13e130]
+      - generic [ref=f13e134]:
+        - generic [ref=f13e137]:
+          - link [ref=f13e139] [cursor=pointer]:
+            - /url: "#anc-9180845"
+            - img "Find your location" [ref=f13e141]
+          - generic [ref=f13e142]:
+            - heading "Our Showrooms" [level=2] [ref=f13e143]
+            - paragraph [ref=f13e144]: Interact with Bosch home appliances and discover the latest innovations for your home. Keep browsing to learn about what’s on in your nearest showroom – and book your next visit below for the best in-store experience.
+            - link "Locations " [ref=f13e145] [cursor=pointer]:
+              - /url: "#anc-9180845"
+            - link "Upcoming events " [ref=f13e146] [cursor=pointer]:
+              - /url: "#anc-9180847"
+            - link "Cooking classes " [ref=f13e147] [cursor=pointer]:
+              - /url: "#anc-9180848"
+            - link "Personal consultations " [ref=f13e148] [cursor=pointer]:
+              - /url: "#anc-9180849"
+            - link "Experience Centres " [ref=f13e149] [cursor=pointer]:
+              - /url: /experience-bosch/experience-centre
+        - generic:  
+    - main [ref=f13e150]:
+      - generic [ref=f13e152]:
+        - heading "Locations" [level=3] [ref=f13e153]
+        - generic [ref=f13e155]:
+          - generic [ref=f13e156]:
+            - generic [ref=f13e158]:
+              - generic [ref=f13e162]:
+                - generic [ref=f13e163]:
+                  - paragraph [ref=f13e164]:
+                    - strong [ref=f13e165]: Showroom Manager
+                    - text: ": Diksha Kulshrestha"
+                  - paragraph [ref=f13e166]:
+                    - strong [ref=f13e167]: Email
+                    - text: ": Kulshrestha-ext@bshg.com"
+                  - paragraph [ref=f13e168]: BSH Household Appliances Manufacturing Pvt. Ltd
+                  - paragraph [ref=f13e169]: NIIT, Tapasya Building, 2nd Floor
+                  - paragraph [ref=f13e170]: Plot No-5, EFGH, Sector 126
+                  - paragraph [ref=f13e171]: Delhi NCR
+                  - paragraph [ref=f13e172]: Expressway, Greater Noida-201313. UP
+                - paragraph [ref=f13e173]:
+                  - link [ref=f13e174] [cursor=pointer]:
+                    - /url: https://goo.gl/maps/C7LVo9Haw4YQ9KdY6
+                    - generic [ref=f13e175]: Get Directions
+                    - text: 
+              - generic [ref=f13e179]:
+                - generic [ref=f13e180]:
+                  - paragraph [ref=f13e181]:
+                    - strong [ref=f13e182]: Showroom Manager
+                    - text: ": Dipankar Biswas"
+                  - paragraph [ref=f13e183]:
+                    - strong [ref=f13e184]: Email
+                    - text: ": Dipankar.Biswas-ext@bshg.com"
+                  - paragraph [ref=f13e185]: Adventh Infinity@ 5
+                  - paragraph [ref=f13e186]: Sector V , BN Block
+                  - paragraph [ref=f13e187]: BSH Regional Office, Room 809-810
+                  - paragraph [ref=f13e188]: Kolkata - 700091
+                - paragraph [ref=f13e189]:
+                  - link [ref=f13e190] [cursor=pointer]:
+                    - /url: https://www.google.com/maps/search/Adventz+Infinity@+5+Sector+V+,+BN+Block+BSH+Regional+Office,+Room+809-810+Kolkata+-+700091/@22.5798288,88.4335646,17z/data=!3m1!4b1
+                    - generic [ref=f13e191]: Get Directions
+                    - text: 
+              - generic [ref=f13e195]:
+                - generic [ref=f13e196]:
+                  - paragraph [ref=f13e197]:
+                    - strong [ref=f13e198]: Showroom Manager
+                    - text: ": Monica Kodigudla"
+                  - paragraph [ref=f13e199]:
+                    - strong [ref=f13e200]: Email
+                    - text: ": Monica.KodigudlaM-ext@bshg.com"
+                  - paragraph [ref=f13e201]: BSH Household Appliances Manufacturing Pvt. Ltd.
+                  - paragraph [ref=f13e202]: G square , 1st floor, Madhura Nagar colony, Gachibowli
+                  - paragraph [ref=f13e203]: Hyderabad - 500032
+                  - paragraph [ref=f13e204]: "Telephone Number : 080-67521111"
+                - paragraph [ref=f13e205]:
+                  - link [ref=f13e206] [cursor=pointer]:
+                    - /url: https://maps.app.goo.gl/WzNntJeWdFeSc1gAA?g_st=iw
+                    - generic [ref=f13e207]: Get directions
+                    - text: 
+              - tabpanel [ref=f13e208]:
+                - generic [ref=f13e211]:
+                  - generic [ref=f13e212]:
+                    - paragraph [ref=f13e213]:
+                      - strong [ref=f13e214]: Showroom Manager
+                      - text: ": Priyanka Ghoderao"
+                    - paragraph [ref=f13e215]:
+                      - strong [ref=f13e216]: Email
+                      - text: ": Priyanka.Ghoderao-ext@bshg.com"
+                    - paragraph [ref=f13e217]: BSH Household Appliances Manufacturing Pvt .Ltd
+                    - paragraph [ref=f13e218]: Arena House, 2nd Floor Main Building, Plot No.103, Road No.12, MIDC, Andheri East
+                    - paragraph [ref=f13e219]: Mumbai 400093
+                    - paragraph
+                  - paragraph [ref=f13e220]:
+                    - link "Get directions " [ref=f13e221] [cursor=pointer]:
+                      - /url: https://goo.gl/maps/jqe7JUeWijBD8T9DA
+                      - generic [ref=f13e222]: Get directions
+                      - text: 
+              - tabpanel [ref=f13e223]:
+                - generic [ref=f13e226]:
+                  - generic [ref=f13e227]:
+                    - paragraph [ref=f13e228]:
+                      - strong [ref=f13e229]: Showroom Manager
+                      - text: ": Diksha Kulshrestha"
+                    - paragraph [ref=f13e230]:
+                      - strong [ref=f13e231]: Email
+                      - text: ": Kulshrestha-ext@bshg.com"
+                    - paragraph [ref=f13e232]: BSH Household Appliances Manufacturing Pvt. Ltd
+                    - paragraph [ref=f13e233]: NIIT, Tapasya Building, 2nd Floor
+                    - paragraph [ref=f13e234]: Plot No-5, EFGH, Sector 126
+                    - paragraph [ref=f13e235]: Delhi NCR
+                    - paragraph [ref=f13e236]: Expressway, Greater Noida-201313. UP
+                  - paragraph [ref=f13e237]:
+                    - link "Get Directions " [ref=f13e238] [cursor=pointer]:
+                      - /url: https://goo.gl/maps/C7LVo9Haw4YQ9KdY6
+                      - generic [ref=f13e239]: Get Directions
+                      - text: 
+              - tabpanel [ref=f13e240]:
+                - generic [ref=f13e243]:
+                  - generic [ref=f13e244]:
+                    - paragraph [ref=f13e245]:
+                      - strong [ref=f13e246]: Showroom Manager
+                      - text: ": Dipankar Biswas"
+                    - paragraph [ref=f13e247]:
+                      - strong [ref=f13e248]: Email
+                      - text: ": Dipankar.Biswas-ext@bshg.com"
+                    - paragraph [ref=f13e249]: Adventh Infinity@ 5
+                    - paragraph [ref=f13e250]: Sector V , BN Block
+                    - paragraph [ref=f13e251]: BSH Regional Office, Room 809-810
+                    - paragraph [ref=f13e252]: Kolkata - 700091
+                  - paragraph [ref=f13e253]:
+                    - link "Get Directions " [ref=f13e254] [cursor=pointer]:
+                      - /url: https://www.google.com/maps/search/Adventz+Infinity@+5+Sector+V+,+BN+Block+BSH+Regional+Office,+Room+809-810+Kolkata+-+700091/@22.5798288,88.4335646,17z/data=!3m1!4b1
+                      - generic [ref=f13e255]: Get Directions
+                      - text: 
+              - tabpanel [aria-hidden] [ref=f13e256]:
+                - generic [ref=f13e259]:
+                  - generic [ref=f13e260]:
+                    - paragraph [ref=f13e261]:
+                      - strong [ref=f13e262]: Showroom Manager
+                      - text: ": Monica Kodigudla"
+                    - paragraph [ref=f13e263]:
+                      - strong [ref=f13e264]: Email
+                      - text: ": Monica.KodigudlaM-ext@bshg.com"
+                    - paragraph [ref=f13e265]: BSH Household Appliances Manufacturing Pvt. Ltd.
+                    - paragraph [ref=f13e266]: G square , 1st floor, Madhura Nagar colony, Gachibowli
+                    - paragraph [ref=f13e267]: Hyderabad - 500032
+                    - paragraph [ref=f13e268]: "Telephone Number : 080-67521111"
+                  - paragraph [ref=f13e269]:
+                    - link [ref=f13e270] [cursor=pointer]:
+                      - /url: https://maps.app.goo.gl/WzNntJeWdFeSc1gAA?g_st=iw
+                      - generic [ref=f13e271]: Get directions
+                      - text: 
+              - generic [ref=f13e275]:
+                - generic [ref=f13e276]:
+                  - paragraph [ref=f13e277]:
+                    - strong [ref=f13e278]: Showroom Manager
+                    - text: ": Priyanka Ghoderao"
+                  - paragraph [ref=f13e279]:
+                    - strong [ref=f13e280]: Email
+                    - text: ": Priyanka.Ghoderao-ext@bshg.com"
+                  - paragraph [ref=f13e281]: BSH Household Appliances Manufacturing Pvt .Ltd
+                  - paragraph [ref=f13e282]: Arena House, 2nd Floor Main Building, Plot No.103, Road No.12, MIDC, Andheri East
+                  - paragraph [ref=f13e283]: Mumbai 400093
+                - paragraph [ref=f13e284]:
+                  - link [ref=f13e285] [cursor=pointer]:
+                    - /url: https://goo.gl/maps/jqe7JUeWijBD8T9DA
+                    - generic [ref=f13e286]: Get directions
+                    - text: 
+              - generic [ref=f13e290]:
+                - generic [ref=f13e291]:
+                  - paragraph [ref=f13e292]:
+                    - strong [ref=f13e293]: Showroom Manager
+                    - text: ": Diksha Kulshrestha"
+                  - paragraph [ref=f13e294]:
+                    - strong [ref=f13e295]: Email
+                    - text: ": Kulshrestha-ext@bshg.com"
+                  - paragraph [ref=f13e296]: BSH Household Appliances Manufacturing Pvt. Ltd
+                  - paragraph [ref=f13e297]: NIIT, Tapasya Building, 2nd Floor
+                  - paragraph [ref=f13e298]: Plot No-5, EFGH, Sector 126
+                  - paragraph [ref=f13e299]: Delhi NCR
+                  - paragraph [ref=f13e300]: Expressway, Greater Noida-201313. UP
+                - paragraph [ref=f13e301]:
+                  - link [ref=f13e302] [cursor=pointer]:
+                    - /url: https://goo.gl/maps/C7LVo9Haw4YQ9KdY6
+                    - generic [ref=f13e303]: Get Directions
+                    - text: 
+              - generic [ref=f13e307]:
+                - generic [ref=f13e308]:
+                  - paragraph [ref=f13e309]:
+                    - strong [ref=f13e310]: Showroom Manager
+                    - text: ": Dipankar Biswas"
+                  - paragraph [ref=f13e311]:
+                    - strong [ref=f13e312]: Email
+                    - text: ": Dipankar.Biswas-ext@bshg.com"
+                  - paragraph [ref=f13e313]: Adventh Infinity@ 5
+                  - paragraph [ref=f13e314]: Sector V , BN Block
+                  - paragraph [ref=f13e315]: BSH Regional Office, Room 809-810
+                  - paragraph [ref=f13e316]: Kolkata - 700091
+                - paragraph [ref=f13e317]:
+                  - link [ref=f13e318] [cursor=pointer]:
+                    - /url: https://www.google.com/maps/search/Adventz+Infinity@+5+Sector+V+,+BN+Block+BSH+Regional+Office,+Room+809-810+Kolkata+-+700091/@22.5798288,88.4335646,17z/data=!3m1!4b1
+                    - generic [ref=f13e319]: Get Directions
+                    - text: 
+              - generic [ref=f13e323]:
+                - generic [ref=f13e324]:
+                  - paragraph [ref=f13e325]:
+                    - strong [ref=f13e326]: Showroom Manager
+                    - text: ": Monica Kodigudla"
+                  - paragraph [ref=f13e327]:
+                    - strong [ref=f13e328]: Email
+                    - text: ": Monica.KodigudlaM-ext@bshg.com"
+                  - paragraph [ref=f13e329]: BSH Household Appliances Manufacturing Pvt. Ltd.
+                  - paragraph [ref=f13e330]: G square , 1st floor, Madhura Nagar colony, Gachibowli
+                  - paragraph [ref=f13e331]: Hyderabad - 500032
+                  - paragraph [ref=f13e332]: "Telephone Number : 080-67521111"
+                - paragraph [ref=f13e333]:
+                  - link [ref=f13e334] [cursor=pointer]:
+                    - /url: https://maps.app.goo.gl/WzNntJeWdFeSc1gAA?g_st=iw
+                    - generic [ref=f13e335]: Get directions
+                    - text: 
+            - tablist [ref=f13e337]:
+              - tab "1 of 2" [selected] [ref=f13e338] [cursor=pointer]: "1"
+              - tab "2 of 2" [ref=f13e339] [cursor=pointer]: "2"
+          - generic [ref=f13e340]:
+            - button " Previous" [ref=f13e341] [cursor=pointer]:
+              - text: 
+              - generic [ref=f13e342]: Previous
+            - button " Next" [ref=f13e343] [cursor=pointer]:
+              - text: 
+              - generic [ref=f13e344]: Next
+      - generic [ref=f13e345]:
+        - generic [ref=f13e347]:
+          - heading "Your Bosch experience awaits" [level=2] [ref=f13e349]
+          - paragraph [ref=f13e352]: Our showrooms offer unique ways to get to know Bosch home appliances. Discover their benefits on a personal tour or at one of our special events. You will have the opportunity to test-drive our products and get support from our experts in choosing the right appliances for your home. Use our booking options below to schedule your next visit.
+        - generic [ref=f13e355]:
+          - generic [ref=f13e357]:
+            - generic [ref=f13e359]:
+              - generic [aria-hidden] [ref=f13e360] [cursor=pointer]
+              - img "City Name Brand Experience Centre" [ref=f13e367] [cursor=pointer]
+              - generic [aria-hidden] [ref=f13e368] [cursor=pointer]
+              - generic [aria-hidden] [ref=f13e372] [cursor=pointer]
+              - generic [aria-hidden] [ref=f13e376] [cursor=pointer]
+              - generic [aria-hidden] [ref=f13e380] [cursor=pointer]
+              - generic [aria-hidden] [ref=f13e384] [cursor=pointer]
+            - generic:
+              - button " Previous" [ref=f13e388] [cursor=pointer]:
+                - text: 
+                - generic [ref=f13e389]: Previous
+              - button " Next" [ref=f13e390] [cursor=pointer]:
+                - text: 
+                - generic [ref=f13e391]: Next
+          - generic [ref=f13e392]:
+            - generic [ref=f13e394]:
+              - img "City Name Brand Experience Centre" [ref=f13e398] [cursor=pointer]
+              - img "City Name Brand Experience Centre" [ref=f13e403] [cursor=pointer]
+              - img "City Name Brand Experience Centre" [ref=f13e408] [cursor=pointer]
+            - text:  
+      - generic [ref=f13e410]:
+        - img "Discover upcoming events" [ref=f13e415]
+        - generic [ref=f13e416]:
+          - heading "Upcoming events" [level=2] [ref=f13e418]
+          - generic [ref=f13e419]:
+            - paragraph [ref=f13e422]: Our fun and informative special events give you a sneak peek at the benefits you will enjoy from Bosch home appliances. Meet us in the showroom for hands-on product demos, educational talks, or a casual wine tasting.
+            - paragraph [ref=f13e423]:
+              - link "Discover upcoming events " [ref=f13e424] [cursor=pointer]:
+                - /url: /experience-bosch/outlets/outlets-events
+      - generic [ref=f13e425]:
+        - generic [ref=f13e427]:
+          - heading "Cooking classes" [level=2] [ref=f13e429]
+          - paragraph [ref=f13e432]: Our small-group classes are ideal for getting acquainted with Bosch appliances. Join us in the showroom kitchen where a master chef will guide you through delicious dishes. Discover precisely how Bosch hobs, ovens, hoods and fridges can help you achieve perfect results.
+          - paragraph [ref=f13e433]:
+            - link "Book a cooking class " [ref=f13e434] [cursor=pointer]:
+              - /url: /experience-bosch/outlets/outlets-cooking-class
+        - img "Cooking classes" [ref=f13e439]
+      - generic [ref=f13e440]:
+        - generic [ref=f13e444]:
+          - img "Book your consultation"
+        - generic [ref=f13e445]:
+          - heading "Personal consultations" [level=2] [ref=f13e447]
+          - generic [ref=f13e448]:
+            - paragraph [ref=f13e451]: Bosch home appliances offer more than meets the eye. Let our experienced specialists guide you through our innovative solutions. Get personal assistance and answers to all your questions from our friendly team.
+            - paragraph [ref=f13e452]:
+              - link "Book your consultation " [ref=f13e453] [cursor=pointer]:
+                - /url: /experience-bosch/outlets/outlets-personal-consultation
+      - generic [ref=f13e454]:
+        - generic [ref=f13e456]:
+          - generic [ref=f13e457]: Register for MyBosch.
+          - paragraph [ref=f13e459]: Register for product warranty and enable us to reach out to you with tips & tricks for the usage of your appliance. Your registration with MyBosch comes with a whole range of benefits to make your experience even better.
+          - list [ref=f13e460]:
+            - listitem [ref=f13e461]:
+              - link "Register now " [ref=f13e462] [cursor=pointer]:
+                - /url: https://www.bosch-home.in/mybosch
+        - generic [ref=f13e464]:
+          - generic [ref=f13e465]: Our service
+          - generic [ref=f13e466]:
+            - paragraph [ref=f13e467]: Outstanding service – before and after the purchase.
+            - paragraph [ref=f13e468]: "Toll-Free No: 1800-266-1880"
+            - paragraph [ref=f13e469]: "Working hours: Monday - Saturday: 8 am to 8 pm."
+            - paragraph [ref=f13e470]: "Chat with us (WhatsApp): +91-8451000555"
+          - paragraph [ref=f13e471]:
+            - link " 1800 266 1880" [ref=f13e473] [cursor=pointer]:
+              - /url: tel:1800 266 1880
+              - generic [ref=f13e474]: 
+              - generic [ref=f13e475]: 1800 266 1880
+          - paragraph [ref=f13e476]:
+            - generic [ref=f13e477]: "Email :"
+            - link " service.in@bosch-home.com" [ref=f13e479] [cursor=pointer]:
+              - /url: mailto:service.in@bosch-home.com
+              - generic [ref=f13e480]: 
+              - generic [ref=f13e481]: service.in@bosch-home.com
+          - list [ref=f13e482]:
+            - listitem [ref=f13e483]:
+              - link "Contact us " [ref=f13e484] [cursor=pointer]:
+                - /url: https://www.bosch-home.in/service
+        - generic [ref=f13e486]:
+          - generic [ref=f13e487]: Experience Bosch
+          - paragraph [ref=f13e489]: Discover quality, perfection, and reliability.
+          - list [ref=f13e490]:
+            - listitem [ref=f13e491]:
+              - link "This way " [ref=f13e492] [cursor=pointer]:
+                - /url: https://www.bosch-home.in/experience-bosch
+        - generic [ref=f13e494]:
+          - generic [ref=f13e495]: Find a dealer
+          - paragraph [ref=f13e497]: Reach out to our authorized dealers and brand stores across India.
+          - list [ref=f13e498]:
+            - listitem [ref=f13e499]:
+              - link "Search now " [ref=f13e500] [cursor=pointer]:
+                - /url: https://brandstores.bosch-home.in/
+    - contentinfo [ref=f13e501]:
+      - generic [ref=f13e502]:
+        - navigation [ref=f13e507]:
+          - list [ref=f13e508]:
+            - listitem [ref=f13e509]:
+              - link "Service" [ref=f13e510] [cursor=pointer]:
+                - /url: /en/services
+                - text: 
+            - listitem [ref=f13e512]:
+              - link "Get Support" [ref=f13e513] [cursor=pointer]:
+                - /url: /service/get-support
+            - listitem [ref=f13e514]:
+              - link "Repair service" [ref=f13e515] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=f13e516]:
+              - link "Care & Protection" [ref=f13e517] [cursor=pointer]:
+                - /url: /service/cleaning-and-care/care-and-protection
+            - listitem
+            - listitem [ref=f13e518]:
+              - link "Contact & Info" [ref=f13e519] [cursor=pointer]:
+                - /url: /service/contact-and-info/contact-pages
+            - listitem
+            - listitem [ref=f13e520]:
+              - link "Need more help?" [ref=f13e521] [cursor=pointer]:
+                - /url: /service/contact-us
+          - list [ref=f13e522]:
+            - listitem [ref=f13e523]:
+              - link "Experience Bosch" [ref=f13e524] [cursor=pointer]:
+                - /url: /experience-bosch/bosch-experience-centre
+                - text: 
+            - listitem [ref=f13e526]:
+              - link "History" [ref=f13e527] [cursor=pointer]:
+                - /url: /experience-bosch/history
+            - listitem [ref=f13e528]:
+              - link "Awards" [ref=f13e529] [cursor=pointer]:
+                - /url: /experience-bosch/awards
+          - list [ref=f13e530]:
+            - listitem [ref=f13e531]:
+              - link "Terms and Conditions" [ref=f13e532] [cursor=pointer]:
+                - /url: /metapages/termsandconditions
+                - text: 
+            - listitem [ref=f13e534]:
+              - link "Terms and Conditions of Sale" [ref=f13e535] [cursor=pointer]:
+                - /url: /metapages/terms-and-conditions-of-sale
+            - listitem [ref=f13e536]:
+              - link "General Promotion Terms and Condition" [ref=f13e537] [cursor=pointer]:
+                - /url: /metapages/general-promotion-terms-and-condition
+            - listitem [ref=f13e538]:
+              - link "Warranty on products" [ref=f13e539] [cursor=pointer]:
+                - /url: /experience-bosch/warranty-terms-and-conditions
+            - listitem [ref=f13e540]:
+              - link "Bosch Festive Offer Terms and condition" [ref=f13e541] [cursor=pointer]:
+                - /url: //media3.bosch-home.com/Documents/27932796_Home_Upgarde_TC_Updated_NOV.pdf
+            - listitem [ref=f13e542]:
+              - link "Bosch Onam Offers – Terms & Conditions" [ref=f13e543] [cursor=pointer]:
+                - /url: //media3.bosch-home.com/Documents/29136128_V4_TERMS_AND_CONDITIONS_SCRATCH_AND_WIN_10-07-2026.pdf
+        - generic [ref=f13e545]:
+          - paragraph [ref=f13e546]: Secure Payment Methods
+          - generic [ref=f13e547]:
+            - generic:
+              - generic:
+                - img "Visa"
+            - generic:
+              - generic:
+                - img "Mastercard"
+            - generic:
+              - generic:
+                - img "Rupay"
+            - generic:
+              - generic:
+                - img "UPI"
+        - list [ref=f13e551]:
+          - listitem [ref=f13e552]:
+            - link "FACEBOOK" [ref=f13e553] [cursor=pointer]:
+              - /url: "https://www.facebook.com/BoschHomeIn "
+              - generic [ref=f13e554]: 
+          - listitem [ref=f13e555]:
+            - link "X (TWITTER)" [ref=f13e556] [cursor=pointer]:
+              - /url: "https://twitter.com/boschhomein "
+              - generic [ref=f13e557]: 
+          - listitem [ref=f13e558]:
+            - link "YOUTUBE" [ref=f13e559] [cursor=pointer]:
+              - /url: https://www.youtube.com/user/BoschHomeIn
+              - generic [ref=f13e560]: 
+          - listitem [ref=f13e561]:
+            - link "INSTAGRAM" [ref=f13e562] [cursor=pointer]:
+              - /url: https://www.instagram.com/boschhomein/?hl=en
+              - generic [ref=f13e563]: 
+      - list [ref=f13e567]:
+        - listitem [ref=f13e568]: © 2024 BSH Home Appliances Group
+        - listitem [ref=f13e569]:
+          - link "Responsible Body" [ref=f13e570] [cursor=pointer]:
+            - /url: /metapages/imprint
+        - listitem [ref=f13e571]:
+          - link "Terms and Conditions of use" [ref=f13e572] [cursor=pointer]:
+            - /url: /metapages/termsandconditions
+        - listitem [ref=f13e573]:
+          - link "Privacy policy" [ref=f13e574] [cursor=pointer]:
+            - /url: /metapages/privacy-policy
+        - listitem [ref=f13e575]:
+          - link "E-waste management" [ref=f13e576] [cursor=pointer]:
+            - /url: /metapages/e-waste-management
+  - text: 
+  - generic:
+    - button "Feedback" [ref=f13e577] [cursor=pointer]:  Feedback
+    - text:    
+  - text:    
+  - button [ref=f13e579] [cursor=pointer]:
+    - img "Privacy settings" [ref=f13e580]

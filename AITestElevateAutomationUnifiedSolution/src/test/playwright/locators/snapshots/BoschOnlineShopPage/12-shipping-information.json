@@ -1,0 +1,27 @@
+{
+  "url": "https://www.bosch-home.in/en/checkout/step/shipping",
+  "title": "Shipping Information | Checkout | BOSCH",
+  "capturedAt": "2026-10-11T18:11:06.000Z",
+  "note": "Compact capture of the shipping form (steps 12-25); candidates limited to form controls and headings, fields as emitted by tools/dom-digest.js.",
+  "candidates": [
+    { "tag": "h1", "type": "", "role": "heading", "name": "Shipping Information", "testId": "", "label": "", "placeholder": "", "id": "", "nameAttr": "", "css": "h1" },
+    { "tag": "button", "type": "", "role": "combobox", "name": "Title", "testId": "configurable-form-select-deliveryAddress-title", "label": "", "placeholder": "", "id": "", "nameAttr": "deliveryAddress.title", "css": "" },
+    { "tag": "input", "type": "", "role": "textbox", "name": "First Name*", "testId": "configurable-form-input-deliveryAddress-firstName", "label": "First Name*", "placeholder": "Enter your first name", "id": "deliveryAddress.firstName", "nameAttr": "deliveryAddress.firstName", "css": "#deliveryAddress\\.firstName" },
+    { "tag": "input", "type": "", "role": "textbox", "name": "Last Name*", "testId": "configurable-form-input-deliveryAddress-lastName", "label": "Last Name*", "placeholder": "Enter your last name", "id": "deliveryAddress.lastName", "nameAttr": "deliveryAddress.lastName", "css": "#deliveryAddress\\.lastName" },
+    { "tag": "input", "type": "", "role": "textbox", "name": "House Number*", "testId": "configurable-form-input-deliveryAddress-houseNumber", "label": "House Number*", "placeholder": "Enter your house number", "id": "deliveryAddress.houseNumber", "nameAttr": "deliveryAddress.houseNumber", "css": "#deliveryAddress\\.houseNumber" },
+    { "tag": "input", "type": "", "role": "textbox", "name": "Building*", "testId": "configurable-form-input-deliveryAddress-building", "label": "Building*", "placeholder": "Enter your building name", "id": "deliveryAddress.building", "nameAttr": "deliveryAddress.building", "css": "#deliveryAddress\\.building" },
+    { "tag": "input", "type": "", "role": "textbox", "name": "Street Name*", "testId": "configurable-form-input-deliveryAddress-streetName", "label": "Street Name*", "placeholder": "Enter your street name", "id": "deliveryAddress.streetName", "nameAttr": "deliveryAddress.streetName", "css": "#deliveryAddress\\.streetName" },
+    { "tag": "button", "type": "", "role": "combobox", "name": "Commercial lift", "testId": "configurable-form-select-deliveryAddress-elevatorAvailable", "label": "", "placeholder": "", "id": "", "nameAttr": "deliveryAddress.elevatorAvailable", "css": "" },
+    { "tag": "input", "type": "", "role": "textbox", "name": "Floor number*", "testId": "configurable-form-input-deliveryAddress-floor", "label": "Floor number*", "placeholder": "Enter your floor number", "id": "deliveryAddress.floor", "nameAttr": "deliveryAddress.floor", "css": "#deliveryAddress\\.floor" },
+    { "tag": "button", "type": "", "role": "combobox", "name": "Region", "testId": "configurable-form-select-deliveryAddress-region", "label": "", "placeholder": "", "id": "", "nameAttr": "deliveryAddress.region", "css": "" },
+    { "tag": "input", "type": "", "role": "textbox", "name": "City*", "testId": "configurable-form-input-deliveryAddress-city", "label": "City*", "placeholder": "Enter your city", "id": "deliveryAddress.city", "nameAttr": "deliveryAddress.city", "css": "#deliveryAddress\\.city" },
+    { "tag": "input", "type": "", "role": "textbox", "name": "Pin Code*", "testId": "configurable-form-input-deliveryAddress-postalCode", "label": "Pin Code*", "placeholder": "Enter your pin code", "id": "deliveryAddress.postalCode", "nameAttr": "deliveryAddress.postalCode", "css": "#deliveryAddress\\.postalCode" },
+    { "tag": "input", "type": "tel", "role": "textbox", "name": "Mobile number*", "testId": "configurable-form-input-deliveryAddress-phone", "label": "Mobile number*", "placeholder": "Enter your 10-digit mobile number", "id": "deliveryAddress.phone", "nameAttr": "deliveryAddress.phone", "css": "#deliveryAddress\\.phone" },
+    { "tag": "input", "type": "email", "role": "textbox", "name": "Email*", "testId": "configurable-form-input-deliveryAddress-email", "label": "Email*", "placeholder": "Enter your email", "id": "deliveryAddress.email", "nameAttr": "deliveryAddress.email", "css": "#deliveryAddress\\.email" },
+    { "tag": "button", "type": "submit", "role": "button", "name": "Save", "testId": "form-submit-button", "label": "", "placeholder": "", "id": "", "nameAttr": "", "css": "" },
+    { "tag": "h2", "type": "", "role": "heading", "name": "How would you like to receive your parcel?", "testId": "", "label": "", "placeholder": "", "id": "", "nameAttr": "", "css": "h2" },
+    { "tag": "textarea", "type": "", "role": "textbox", "name": "Delivery Remarks", "testId": "delivery-text-input", "label": "Delivery Remarks", "placeholder": "", "id": "delivery-text-input", "nameAttr": "deliveryText", "css": "" },
+    { "tag": "button", "type": "submit", "role": "button", "name": "Continue", "testId": "continue-button", "label": "", "placeholder": "", "id": "", "nameAttr": "", "css": "" }
+  ]
+}
+

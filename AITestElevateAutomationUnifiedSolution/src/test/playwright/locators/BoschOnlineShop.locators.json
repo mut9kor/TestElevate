@@ -1,0 +1,254 @@
+{
+  "acceptAllButton": {
+    "elementName": "Accept all",
+    "method": "clickAcceptAll",
+    "action": "click",
+    "role": "button",
+    "strategy": "role",
+    "selector": "page.getByRole('button', { name: 'Accept all', exact: true })",
+    "source": "01-home.json"
+  },
+  "homeAppliancesPageHeading": {
+    "elementName": "Home Appliances",
+    "method": "verifyHomeAppliancesPageIsDisplayed",
+    "action": "verifyPage",
+    "role": "heading",
+    "strategy": "testid",
+    "selector": "page.getByTestId('header-tagline')",
+    "source": "01-accept-all.json"
+  },
+  "searchButton": {
+    "elementName": "Search",
+    "method": "clickSearch",
+    "action": "click",
+    "role": "button",
+    "strategy": "testid",
+    "selector": "page.getByTestId('search-icon')",
+    "source": "01-accept-all.json"
+  },
+  "searchInput": {
+    "elementName": "Search",
+    "method": "searchForProduct",
+    "action": "search",
+    "role": "searchbox",
+    "strategy": "testid",
+    "selector": "page.getByTestId('search-icon')",
+    "source": "01-accept-all.json"
+  },
+  "addToCartButton": {
+    "elementName": "Add to cart",
+    "method": "addProductToCart",
+    "action": "addToCart",
+    "role": "button",
+    "strategy": "role",
+    "selector": "page.getByRole('button', { name: 'Add to cart Series 6 washing machine, front loader 10 kg , Cast iron grey', exact: true })",
+    "source": "05-add-to-cart.json"
+  },
+  "upgradeYourProductPageHeading": {
+    "elementName": "Upgrade your product",
+    "method": "verifyUpgradeYourProductPageIsDisplayed",
+    "action": "verifyPage",
+    "role": "heading",
+    "strategy": "testid",
+    "selector": "page.getByTestId('cart-drawer-add-to-cart-confirmation-headline')",
+    "source": "06-upgrade-your-product.json"
+  },
+  "continueToCartButton": {
+    "elementName": "Continue to cart",
+    "method": "clickContinueToCart",
+    "action": "click",
+    "role": "button",
+    "strategy": "testid",
+    "selector": "page.getByTestId('cart-drawer-add-to-cart-confirmation-goto-cart-page')",
+    "source": "06-upgrade-your-product.json"
+  },
+  "yourLocationPageHeading": {
+    "elementName": "Your location",
+    "method": "verifyYourLocationPageIsDisplayed",
+    "action": "verifyPage",
+    "role": "heading",
+    "strategy": "role",
+    "selector": "page.getByRole('heading', { name: 'Your location', exact: true })",
+    "source": "08-your-location.json"
+  },
+  "postCodeInput": {
+    "elementName": "Post Code",
+    "method": "enterPostCode",
+    "action": "enterText",
+    "role": "textbox",
+    "strategy": "role",
+    "selector": "page.getByRole('textbox', { name: 'Enter pin code', exact: true })",
+    "source": "08-your-location.json"
+  },
+  "applyPinCodeButton": {
+    "elementName": "Apply pin code",
+    "method": "clickApplyPinCode",
+    "action": "click",
+    "role": "button",
+    "strategy": "role",
+    "selector": "page.getByRole('button', { name: 'Apply pin code', exact: true })",
+    "source": "08-your-location.json"
+  },
+  "continueToCheckoutButton": {
+    "elementName": "Continue to Checkout",
+    "method": "clickContinueToCheckout",
+    "action": "click",
+    "role": "button",
+    "strategy": "testid",
+    "selector": "page.getByTestId('continue-button')",
+    "source": "08-your-location.json"
+  },
+  "shippingInformationPageHeading": {
+    "elementName": "Shipping Information",
+    "method": "verifyShippingInformationPageIsDisplayed",
+    "action": "verifyPage",
+    "role": "heading",
+    "strategy": "role",
+    "selector": "page.getByRole('heading', { name: 'Shipping Information', exact: true })",
+    "source": "12-shipping-information.json"
+  },
+  "titleDropdown": {
+    "elementName": "Title",
+    "method": "selectTitle",
+    "action": "selectDropdown",
+    "role": "combobox",
+    "strategy": "testid",
+    "selector": "page.getByTestId('configurable-form-select-deliveryAddress-title')",
+    "source": "12-shipping-information.json"
+  },
+  "firstNameInput": {
+    "elementName": "First Name",
+    "method": "enterFirstName",
+    "action": "enterText",
+    "role": "textbox",
+    "strategy": "testid",
+    "selector": "page.getByTestId('configurable-form-input-deliveryAddress-firstName')",
+    "source": "12-shipping-information.json"
+  },
+  "lastNameInput": {
+    "elementName": "Last Name",
+    "method": "enterLastName",
+    "action": "enterText",
+    "role": "textbox",
+    "strategy": "testid",
+    "selector": "page.getByTestId('configurable-form-input-deliveryAddress-lastName')",
+    "source": "12-shipping-information.json"
+  },
+  "houseNumberInput": {
+    "elementName": "House Number",
+    "method": "enterHouseNumber",
+    "action": "enterText",
+    "role": "textbox",
+    "strategy": "testid",
+    "selector": "page.getByTestId('configurable-form-input-deliveryAddress-houseNumber')",
+    "source": "12-shipping-information.json"
+  },
+  "buildingInput": {
+    "elementName": "Building",
+    "method": "enterBuilding",
+    "action": "enterText",
+    "role": "textbox",
+    "strategy": "testid",
+    "selector": "page.getByTestId('configurable-form-input-deliveryAddress-building')",
+    "source": "12-shipping-information.json"
+  },
+  "streetNameInput": {
+    "elementName": "Street Name",
+    "method": "enterStreetName",
+    "action": "enterText",
+    "role": "textbox",
+    "strategy": "testid",
+    "selector": "page.getByTestId('configurable-form-input-deliveryAddress-streetName')",
+    "source": "12-shipping-information.json"
+  },
+  "selectIfCommercialLiftIsAvailableDropdown": {
+    "elementName": "Select if commercial lift is available",
+    "method": "selectSelectIfCommercialLiftIsAvailable",
+    "action": "selectDropdown",
+    "role": "combobox",
+    "strategy": "testid",
+    "selector": "page.getByTestId('availability')",
+    "source": "08-your-location.json"
+  },
+  "pleaseSelectYourStateOrRegionDropdown": {
+    "elementName": "Please select your state or region",
+    "method": "selectPleaseSelectYourStateOrRegion",
+    "action": "selectDropdown",
+    "role": "combobox",
+    "strategy": "testid",
+    "selector": "page.getByTestId('configurable-form-select-deliveryAddress-region')",
+    "source": "12-shipping-information.json"
+  },
+  "floorNumberInput": {
+    "elementName": "Floor number",
+    "method": "enterFloorNumber",
+    "action": "enterText",
+    "role": "textbox",
+    "strategy": "testid",
+    "selector": "page.getByTestId('configurable-form-input-deliveryAddress-floor')",
+    "source": "12-shipping-information.json"
+  },
+  "cityInput": {
+    "elementName": "City",
+    "method": "enterCity",
+    "action": "enterText",
+    "role": "textbox",
+    "strategy": "testid",
+    "selector": "page.getByTestId('configurable-form-input-deliveryAddress-city')",
+    "source": "12-shipping-information.json"
+  },
+  "mobileNumberInput": {
+    "elementName": "Mobile number",
+    "method": "enterMobileNumber",
+    "action": "enterText",
+    "role": "textbox",
+    "strategy": "testid",
+    "selector": "page.getByTestId('configurable-form-input-deliveryAddress-phone')",
+    "source": "12-shipping-information.json"
+  },
+  "emailInput": {
+    "elementName": "Email",
+    "method": "enterEmail",
+    "action": "enterText",
+    "role": "textbox",
+    "strategy": "testid",
+    "selector": "page.getByTestId('configurable-form-input-deliveryAddress-email')",
+    "source": "12-shipping-information.json"
+  },
+  "saveButton": {
+    "elementName": "Save",
+    "method": "clickSave",
+    "action": "click",
+    "role": "button",
+    "strategy": "testid",
+    "selector": "page.getByTestId('form-submit-button')",
+    "source": "12-shipping-information.json"
+  },
+  "deliveryInformationPageHeading": {
+    "elementName": "Delivery Information",
+    "method": "verifyDeliveryInformationPageIsDisplayed",
+    "action": "verifyPage",
+    "role": "heading",
+    "strategy": "role",
+    "selector": "page.getByRole('heading', { name: 'Delivery Information', exact: true })",
+    "source": "26-delivery-information.json"
+  },
+  "continueButton": {
+    "elementName": "Continue",
+    "method": "clickContinue",
+    "action": "click",
+    "role": "button",
+    "strategy": "testid",
+    "selector": "page.getByTestId('continue-button')",
+    "source": "12-shipping-information.json"
+  },
+  "pleaseEnterYourPaymentInformationPageHeading": {
+    "elementName": "Please enter your payment information",
+    "method": "verifyPleaseEnterYourPaymentInformationPageIsDisplayed",
+    "action": "verifyPage",
+    "role": "heading",
+    "strategy": "role",
+    "selector": "page.getByRole('heading', { name: 'Please enter your payment information', exact: true })",
+    "source": "28-payment-information.json"
+  }
+}

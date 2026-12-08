@@ -1,0 +1,39 @@
+<settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0
+                              https://maven.apache.org/xsd/settings-1.0.0.xsd">
+
+    <!-- Corporate proxy, resolved from the PAC script http://xyz.com/xyz.pac
+         Maven cannot evaluate PAC files, so the host/port are pinned here. -->
+    <proxies>
+        <proxy>
+            <id>proxy</id>
+            <active>true</active>
+            <protocol>http</protocol>
+            <host>abc.xyz.com</host>
+            <port>8080</port>
+            <nonProxyHosts>localhost|127.0.0.1|*.bosch.com|*.rb-artifactory.xyz.com</nonProxyHosts>
+        </proxy>
+    </proxies>
+
+    <servers>
+<!--        <server>-->
+<!--            <id>#{FEED_NAME}#</id>-->
+<!--            <username>#{ORGANIZATION_NAME}#</username>-->
+<!--            <password>#{PERSONAL_ACCESS_TOKEN}#</password>-->
+<!--        </server>-->
+        <server>
+            <id>abc</id>
+            <username>user</username>
+            <password>token</password>
+        </server>
+
+    </servers>
+    <mirrors>
+<!--        <mirror>-->
+<!--            <id>#{FEED_NAME}#</id>-->
+<!--            <url>https://pkgs.dev.azure.com/#{ORGANIZATION_NAME}#/#{PROJECT_NAME}#/_packaging/#{FEED_NAME}#/maven/v1</url>-->
+<!--            <mirrorOf>*</mirrorOf>-->
+<!--        </mirror>-->
+    </mirrors>
+</settings>

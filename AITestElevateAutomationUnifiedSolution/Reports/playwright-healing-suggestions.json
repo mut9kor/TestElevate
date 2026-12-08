@@ -1,0 +1,117 @@
+{
+  "BoschOnlineShopPage.homeAppliancesPageHeading": {
+    "original": "page.getByRole('heading', { name: 'Home Appliances' }).first()",
+    "healed": {
+      "kind": "testid",
+      "value": "header-tagline",
+      "elementName": "Home Appliances",
+      "fieldName": "homeAppliancesPageHeading",
+      "pageObject": "BoschOnlineShopPage",
+      "pageVerification": true
+    },
+    "healedAt": "2026-10-11T08:42:42.496Z",
+    "healCount": 1,
+    "page": "https://www.bosch-home.in/en",
+    "elementName": "Home Appliances",
+    "pageObject": "BoschOnlineShopPage",
+    "field": "homeAppliancesPageHeading",
+    "status": "pending"
+  },
+  "BoschOnlineShopPage.outletsButton": {
+    "original": "page.getByRole('button', { name: 'Outlets' })",
+    "healed": {
+      "kind": "role",
+      "value": "link",
+      "name": "Outlets",
+      "exact": true,
+      "elementName": "Outlets",
+      "fieldName": "outletsButton",
+      "pageObject": "BoschOnlineShopPage"
+    },
+    "healedAt": "2026-10-11T08:43:28.926Z",
+    "healCount": 1,
+    "page": "https://www.bosch-home.in/experience-bosch/outlets",
+    "elementName": "Outlets",
+    "pageObject": "BoschOnlineShopPage",
+    "field": "outletsButton",
+    "status": "pending"
+  },
+  "BoschOnlineShopPage.continueToCartButton": {
+    "original": "page.getByTestId('cart-drawer-goto-cart')",
+    "healed": {
+      "kind": "role",
+      "value": "link",
+      "name": "Continue to cart",
+      "exact": true,
+      "elementName": "Continue to cart",
+      "fieldName": "continueToCartButton",
+      "pageObject": "BoschOnlineShopPage",
+      "mcpOnly": true
+    },
+    "healedAt": "2026-10-11T21:49:46.653Z",
+    "healCount": 5,
+    "page": "https://www.bosch-home.in/en/checkout/cart",
+    "elementName": "Continue to cart",
+    "pageObject": "BoschOnlineShopPage",
+    "field": "continueToCartButton",
+    "status": "pending"
+  },
+  "BoschOnlineShopPage.applyPinCodeButton": {
+    "original": "page.getByRole('button', { name: 'Apply pincode now', exact: true })",
+    "healed": {
+      "kind": "role",
+      "value": "button",
+      "name": "Apply pin code",
+      "exact": true,
+      "elementName": "Apply pin code",
+      "fieldName": "applyPinCodeButton",
+      "pageObject": "BoschOnlineShopPage"
+    },
+    "healedAt": "2026-10-11T21:50:35.782Z",
+    "healCount": 4,
+    "page": "https://www.bosch-home.in/en/checkout/cart",
+    "elementName": "Apply pin code",
+    "pageObject": "BoschOnlineShopPage",
+    "field": "applyPinCodeButton",
+    "status": "pending"
+  },
+  "BoschOnlineShopPage.experienceBoschButton": {
+    "original": "page.getByRole('button', { name: 'Experience', exact: true })",
+    "healed": {
+      "kind": "role",
+      "value": "button",
+      "name": "Experience Bosch",
+      "exact": true,
+      "elementName": "Experience Bosch",
+      "fieldName": "experienceBoschButton",
+      "pageObject": "BoschOnlineShopPage"
+    },
+    "healedAt": "2026-10-11T21:51:39.593Z",
+    "healCount": 2,
+    "page": "https://www.bosch-home.in/en",
+    "elementName": "Experience Bosch",
+    "pageObject": "BoschOnlineShopPage",
+    "field": "experienceBoschButton",
+    "status": "pending"
+  },
+  "BoschOnlineShopPage.continueToCheckoutButton": {
+    "original": "page.getByTestId('checkout-continue-btn')",
+    "healed": {
+      "kind": "role",
+      "value": "button",
+      "name": "Continue to Checkout",
+      "exact": true,
+      "elementName": "Continue to Checkout",
+      "fieldName": "continueToCheckoutButton",
+      "pageObject": "BoschOnlineShopPage",
+      "mcpOnly": true
+    },
+    "healedAt": "2026-10-11T21:43:40.500Z",
+    "healCount": 1,
+    "page": "https://www.bosch-home.in/en/checkout/cart",
+    "elementName": "Continue to Checkout",
+    "pageObject": "BoschOnlineShopPage",
+    "field": "continueToCheckoutButton",
+    "status": "pending"
+  }
+}

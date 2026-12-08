@@ -1,0 +1,108 @@
+[2026-10-11T22:25:58.598Z] ================ SPAWN ================
+[2026-10-11T22:25:58.599Z] execPath : C:\Program Files\nodejs\node.exe
+[2026-10-11T22:25:58.600Z] version  : v24.21.0
+[2026-10-11T22:25:58.600Z] cwd      : C:\
+[2026-10-11T22:25:58.601Z] argv     : ["C:\\Program Files\\nodejs\\node.exe","C:\\Projects\\AIHybridAutomationFrameworkDemo\\AITestAutomationUnifiedSolution\\tools\\mcp-wrapper.js","--browser","chrome","--headless"]
+[2026-10-11T22:25:58.601Z] PATH     : C:\Program Files\Java\jdk-21.0.12.1\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Program Files\nodejs\;C:\Program Files\7-Zip;C:\Program Files\dotnet\;C:\Users\MUT9KOR\AppData\Local\Microsoft\WindowsApps;C:\Users\MUT9KOR\AppData\Roaming\npm;C:\Program Files\JetBrains\IntelliJ IDEA 2026.2.3\bin;C:\apache-maven-3.10.0\bin;C:\Users\MUT9KOR\AppData\Local\Programs\Git\cmd;C:\Program Files\Java\jdk-21.0.12.1\bin;;C:\Users\MUT9KOR\AppData\Local\github-copilot\jetbrains-terminal\copilot-cli-shim\v1;C:\Projects\AIHybridAutomationFrameworkDemo\AITestAutomationUnifiedSolution\node_modules\.bin
+[2026-10-11T22:25:58.602Z] NODE_OPTIONS: <none>
+[2026-10-11T22:25:58.603Z] NODE_PATH   : <none>
+[2026-10-11T22:25:58.603Z] HTTP_PROXY  : <none>
+[2026-10-11T22:25:58.604Z] cli exists  : true
+[2026-10-11T22:25:58.605Z] delegating argv: ["C:\\Program Files\\nodejs\\node.exe","C:\\Projects\\AIHybridAutomationFrameworkDemo\\AITestAutomationUnifiedSolution\\node_modules\\@playwright\\mcp\\cli.js","--browser","chrome","--headless"]
+[2026-10-11T22:25:58.879Z] cli.js required OK
+[2026-10-24T06:40:41.091Z] ================ SPAWN ================
+[2026-10-24T06:40:41.094Z] execPath : C:\Program Files\nodejs\node.exe
+[2026-10-24T06:40:41.095Z] version  : v24.21.0
+[2026-10-24T06:40:41.096Z] cwd      : C:\Windows\System32
+[2026-10-24T06:40:41.097Z] argv     : ["C:\\Program Files\\nodejs\\node.exe","C:\\Projects\\AIHybridAutomationFrameworkDemo\\AITestAutomationUnifiedSolution\\tools\\mcp-wrapper.js","--browser","chrome","--headless"]
+[2026-10-24T06:40:41.099Z] PATH     : C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Program Files\nodejs\;C:\Program Files\7-Zip;C:\Program Files\dotnet\;C:\Users\MUT9KOR\AppData\Local\Microsoft\WindowsApps;C:\Users\MUT9KOR\AppData\Roaming\npm;C:\Program Files\JetBrains\IntelliJ IDEA 2026.2.3\bin;C:\apache-maven-3.10.0\bin;C:\Users\MUT9KOR\AppData\Local\Programs\Git\cmd;C:\Program Files\Java\jdk-21.0.12.1\bin;
+[2026-10-24T06:40:41.100Z] NODE_OPTIONS: <none>
+[2026-10-24T06:40:41.101Z] NODE_PATH   : <none>
+[2026-10-24T06:40:41.102Z] HTTP_PROXY  : <none>
+[2026-10-24T06:40:41.104Z] cli exists  : true
+[2026-10-24T06:40:41.105Z] delegating argv: ["C:\\Program Files\\nodejs\\node.exe","C:\\Projects\\AIHybridAutomationFrameworkDemo\\AITestAutomationUnifiedSolution\\node_modules\\@playwright\\mcp\\cli.js","--browser","chrome","--headless"]
+[2026-10-24T06:40:45.335Z] cli.js required OK
+[2026-10-25T15:45:38.782Z] ================ SPAWN ================
+[2026-10-25T15:45:38.787Z] execPath : C:\Program Files\nodejs\node.exe
+[2026-10-25T15:45:38.788Z] version  : v24.21.0
+[2026-10-25T15:45:38.788Z] cwd      : C:\Windows\system32
+[2026-10-25T15:45:38.789Z] argv     : ["C:\\Program Files\\nodejs\\node.exe","C:\\Projects\\AIHybridAutomationFrameworkDemo\\AITestAutomationUnifiedSolution\\tools\\mcp-wrapper.js","--browser","chrome","--headless"]
+[2026-10-25T15:45:38.790Z] PATH     : C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Program Files\nodejs\;C:\Program Files\7-Zip;C:\Program Files\dotnet\;C:\Users\MUT9KOR\AppData\Local\Microsoft\WindowsApps;C:\Users\MUT9KOR\AppData\Roaming\npm;C:\Program Files\JetBrains\IntelliJ IDEA 2026.2.3\bin;C:\apache-maven-3.10.0\bin;C:\Users\MUT9KOR\AppData\Local\Programs\Git\cmd;C:\Program Files\Java\jdk-21.0.12.1\bin;
+[2026-10-25T15:45:38.791Z] NODE_OPTIONS: <none>
+[2026-10-25T15:45:38.791Z] NODE_PATH   : <none>
+[2026-10-25T15:45:38.792Z] HTTP_PROXY  : <none>
+[2026-10-25T15:45:38.793Z] cli exists  : true
+[2026-10-25T15:45:38.794Z] delegating argv: ["C:\\Program Files\\nodejs\\node.exe","C:\\Projects\\AIHybridAutomationFrameworkDemo\\AITestAutomationUnifiedSolution\\node_modules\\@playwright\\mcp\\cli.js","--browser","chrome","--headless"]
+[2026-10-25T15:45:41.125Z] cli.js required OK
+[2026-10-30T06:00:17.787Z] ================ SPAWN ================
+[2026-10-30T06:00:17.793Z] execPath : C:\Program Files\nodejs\node.exe
+[2026-10-30T06:00:17.794Z] version  : v24.21.0
+[2026-10-30T06:00:17.794Z] cwd      : C:\Windows\System32
+[2026-10-30T06:00:17.795Z] argv     : ["C:\\Program Files\\nodejs\\node.exe","C:\\Projects\\AIHybridAutomationFrameworkDemo\\AITestAutomationUnifiedSolution\\tools\\mcp-wrapper.js","--browser","chrome","--headless"]
+[2026-10-30T06:00:17.796Z] PATH     : C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Program Files\nodejs\;C:\Program Files\7-Zip;C:\Program Files\dotnet\;C:\Users\MUT9KOR\AppData\Local\Microsoft\WindowsApps;C:\Users\MUT9KOR\AppData\Roaming\npm;C:\Program Files\JetBrains\IntelliJ IDEA 2026.2.3\bin;C:\apache-maven-3.10.0\bin;C:\Users\MUT9KOR\AppData\Local\Programs\Git\cmd;C:\Program Files\Java\jdk-21.0.12.1\bin;
+[2026-10-30T06:00:17.798Z] NODE_OPTIONS: <none>
+[2026-10-30T06:00:17.799Z] NODE_PATH   : <none>
+[2026-10-30T06:00:17.800Z] HTTP_PROXY  : <none>
+[2026-10-30T06:00:17.803Z] cli exists  : true
+[2026-10-30T06:00:17.804Z] delegating argv: ["C:\\Program Files\\nodejs\\node.exe","C:\\Projects\\AIHybridAutomationFrameworkDemo\\AITestAutomationUnifiedSolution\\node_modules\\@playwright\\mcp\\cli.js","--browser","chrome","--headless"]
+[2026-10-30T06:00:20.993Z] cli.js required OK
+[2026-11-04T15:47:53.438Z] ================ SPAWN ================
+[2026-11-04T15:47:53.441Z] execPath : C:\Program Files\nodejs\node.exe
+[2026-11-04T15:47:53.441Z] version  : v24.21.0
+[2026-11-04T15:47:53.441Z] cwd      : C:\Windows\System32
+[2026-11-04T15:47:53.442Z] argv     : ["C:\\Program Files\\nodejs\\node.exe","C:\\Projects\\AIHybridAutomationFrameworkDemo\\AITestAutomationUnifiedSolution\\tools\\mcp-wrapper.js","--browser","chrome","--headless"]
+[2026-11-04T15:47:53.442Z] PATH     : C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Program Files\nodejs\;C:\Program Files\7-Zip;C:\Program Files\dotnet\;C:\Users\MUT9KOR\AppData\Local\Microsoft\WindowsApps;C:\Users\MUT9KOR\AppData\Roaming\npm;C:\Program Files\JetBrains\IntelliJ IDEA 2026.2.3\bin;C:\apache-maven-3.10.0\bin;C:\Users\MUT9KOR\AppData\Local\Programs\Git\cmd;C:\Program Files\Java\jdk-21.0.12.1\bin;
+[2026-11-04T15:47:53.442Z] NODE_OPTIONS: <none>
+[2026-11-04T15:47:53.443Z] NODE_PATH   : <none>
+[2026-11-04T15:47:53.443Z] HTTP_PROXY  : <none>
+[2026-11-04T15:47:53.444Z] cli exists  : true
+[2026-11-04T15:47:53.444Z] delegating argv: ["C:\\Program Files\\nodejs\\node.exe","C:\\Projects\\AIHybridAutomationFrameworkDemo\\AITestAutomationUnifiedSolution\\node_modules\\@playwright\\mcp\\cli.js","--browser","chrome","--headless"]
+[2026-11-04T15:47:53.781Z] cli.js required OK
+[2026-11-09T06:10:25.041Z] ================ SPAWN ================
+[2026-11-09T06:10:25.044Z] execPath : C:\Program Files\nodejs\node.exe
+[2026-11-09T06:10:25.044Z] version  : v24.21.0
+[2026-11-09T06:10:25.045Z] cwd      : C:\Windows\System32
+[2026-11-09T06:10:25.046Z] argv     : ["C:\\Program Files\\nodejs\\node.exe","C:\\Projects\\AIHybridAutomationFrameworkDemo\\AITestAutomationUnifiedSolution\\tools\\mcp-wrapper.js","--browser","chrome","--headless"]
+[2026-11-09T06:10:25.046Z] PATH     : C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Program Files\nodejs\;C:\Program Files\7-Zip;C:\Program Files\dotnet\;C:\Users\MUT9KOR\AppData\Local\Microsoft\WindowsApps;C:\Users\MUT9KOR\AppData\Roaming\npm;C:\Program Files\JetBrains\IntelliJ IDEA 2026.2.3\bin;C:\apache-maven-3.10.0\bin;C:\Users\MUT9KOR\AppData\Local\Programs\Git\cmd;C:\Program Files\Java\jdk-21.0.12.1\bin;
+[2026-11-09T06:10:25.047Z] NODE_OPTIONS: <none>
+[2026-11-09T06:10:25.048Z] NODE_PATH   : <none>
+[2026-11-09T06:10:25.048Z] HTTP_PROXY  : <none>
+[2026-11-09T06:10:25.050Z] cli exists  : true
+[2026-11-09T06:10:25.051Z] delegating argv: ["C:\\Program Files\\nodejs\\node.exe","C:\\Projects\\AIHybridAutomationFrameworkDemo\\AITestAutomationUnifiedSolution\\node_modules\\@playwright\\mcp\\cli.js","--browser","chrome","--headless"]
+[2026-11-09T06:10:25.413Z] cli.js required OK
+[2026-11-09T06:15:12.220Z] ================ SPAWN ================
+[2026-11-09T06:15:12.224Z] execPath : C:\Program Files\nodejs\node.exe
+[2026-11-09T06:15:12.224Z] version  : v24.21.0
+[2026-11-09T06:15:12.228Z] cwd      : C:\Users\MUT9KOR
+[2026-11-09T06:15:12.230Z] argv     : ["C:\\Program Files\\nodejs\\node.exe","C:\\Projects\\AIHybridAutomationFrameworkDemo\\AITestAutomationUnifiedSolution\\tools\\mcp-wrapper.js","--browser","chrome","--headless"]
+[2026-11-09T06:15:12.230Z] PATH     : C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Program Files\nodejs\;C:\Program Files\7-Zip;C:\Program Files\dotnet\;C:\Users\MUT9KOR\AppData\Local\Microsoft\WindowsApps;C:\Users\MUT9KOR\AppData\Roaming\npm;C:\Program Files\JetBrains\IntelliJ IDEA 2026.2.3\bin;C:\apache-maven-3.10.0\bin;C:\Users\MUT9KOR\AppData\Local\Programs\Git\cmd;C:\Program Files\Java\jdk-21.0.12.1\bin;
+[2026-11-09T06:15:12.231Z] NODE_OPTIONS: <none>
+[2026-11-09T06:15:12.232Z] NODE_PATH   : <none>
+[2026-11-09T06:15:12.232Z] HTTP_PROXY  : <none>
+[2026-11-09T06:15:12.233Z] cli exists  : true
+[2026-11-09T06:15:12.234Z] delegating argv: ["C:\\Program Files\\nodejs\\node.exe","C:\\Projects\\AIHybridAutomationFrameworkDemo\\AITestAutomationUnifiedSolution\\node_modules\\@playwright\\mcp\\cli.js","--browser","chrome","--headless"]
+[2026-11-09T06:15:20.484Z] cli.js required OK
+[2026-11-09T09:45:19.330Z] ================ SPAWN ================
+[2026-11-09T09:45:19.332Z] execPath : C:\Program Files\nodejs\node.exe
+[2026-11-09T09:45:19.333Z] version  : v24.21.0
+[2026-11-09T09:45:19.333Z] cwd      : C:\Users\MUT9KOR
+[2026-11-09T09:45:19.334Z] argv     : ["C:\\Program Files\\nodejs\\node.exe","C:\\Projects\\AIHybridAutomationFrameworkDemo\\AITestAutomationUnifiedSolution\\tools\\mcp-wrapper.js","--browser","chrome","--headless"]
+[2026-11-09T09:45:19.334Z] PATH     : C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Program Files\nodejs\;C:\Program Files\7-Zip;C:\Program Files\dotnet\;C:\Users\MUT9KOR\AppData\Local\Microsoft\WindowsApps;C:\Users\MUT9KOR\AppData\Roaming\npm;C:\Program Files\JetBrains\IntelliJ IDEA 2026.2.3\bin;C:\apache-maven-3.10.0\bin;C:\Users\MUT9KOR\AppData\Local\Programs\Git\cmd;C:\Program Files\Java\jdk-21.0.12.1\bin;
+[2026-11-09T09:45:19.335Z] NODE_OPTIONS: <none>
+[2026-11-09T09:45:19.335Z] NODE_PATH   : <none>
+[2026-11-09T09:45:19.336Z] HTTP_PROXY  : <none>
+[2026-11-09T09:45:19.336Z] cli exists  : true
+[2026-11-09T09:45:19.337Z] delegating argv: ["C:\\Program Files\\nodejs\\node.exe","C:\\Projects\\AIHybridAutomationFrameworkDemo\\AITestAutomationUnifiedSolution\\node_modules\\@playwright\\mcp\\cli.js","--browser","chrome","--headless"]
+[2026-11-09T09:45:19.678Z] cli.js required OK
+[2026-12-02T05:22:24.782Z] ================ SPAWN ================
+[2026-12-02T05:22:24.786Z] execPath : C:\Program Files\nodejs\node.exe
+[2026-12-02T05:22:24.787Z] version  : v24.21.0
+[2026-12-02T05:22:24.788Z] cwd      : C:\Program Files\JetBrains\IntelliJ IDEA 2026.2.3
+[2026-12-02T05:22:24.789Z] argv     : ["C:\\Program Files\\nodejs\\node.exe","C:\\Projects\\AIHybridAutomationFrameworkDemo\\AITestAutomationUnifiedSolution\\tools\\mcp-wrapper.js","--browser","chrome","--headless"]
+[2026-12-02T05:22:24.789Z] PATH     : C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Program Files\nodejs\;C:\Program Files\7-Zip;C:\Program Files\dotnet\;C:\Users\MUT9KOR\AppData\Local\Microsoft\WindowsApps;C:\Users\MUT9KOR\AppData\Roaming\npm;C:\Program Files\JetBrains\IntelliJ IDEA 2026.2.3\bin;C:\apache-maven-3.10.0\bin;C:\Users\MUT9KOR\AppData\Local\Programs\Git\cmd;C:\Program Files\Java\jdk-21.0.12.1\bin;
+[2026-12-02T05:22:24.790Z] NODE_OPTIONS: <none>
+[2026-12-02T05:22:24.791Z] NODE_PATH   : <none>
+[2026-12-02T05:22:24.792Z] HTTP_PROXY  : <none>
+[2026-12-02T05:22:24.793Z] cli exists  : true
+[2026-12-02T05:22:24.794Z] delegating argv: ["C:\\Program Files\\nodejs\\node.exe","C:\\Projects\\AIHybridAutomationFrameworkDemo\\AITestAutomationUnifiedSolution\\node_modules\\@playwright\\mcp\\cli.js","--browser","chrome","--headless"]
+[2026-12-02T05:22:25.459Z] cli.js required OK

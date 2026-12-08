@@ -1,0 +1,15 @@
+
+{
+  "servers": {
+    "playwright": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "C:/Projects/AIHybridAutomationFrameworkDemo/AITestAutomationUnifiedSolution/node_modules/@playwright/mcp/cli.js",
+        "--browser",
+        "chrome",
+        "--headless"
+      ]
+    }
+  }
+}

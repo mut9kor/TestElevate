@@ -1,0 +1,34 @@
+{
+  "servers": {
+    "playwright": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "C:/Projects/AIHybridAutomationFrameworkDemo/AITestAutomationUnifiedSolution/node_modules/@playwright/mcp/cli.js",
+        "--browser",
+        "chrome",
+        "--headless",
+        "--proxy-server",
+        "http://rb-proxy-in.bosch.com:8080",
+        "--proxy-bypass",
+        "localhost,127.0.0.1,.internal",
+        "--ignore-https-errors",
+        "--viewport-size",
+        "1920,1080",
+        "--timeout-navigation",
+        "90000",
+        "--timeout-action",
+        "30000",
+        "--save-session",
+        "--output-dir",
+        "Reports/mcp",
+        "--isolated"
+      ],
+      "env": {
+        "HTTP_PROXY": "http://rb-proxy-in.bosch.com:8080",
+        "HTTPS_PROXY": "http://rb-proxy-in.bosch.com:8080",
+        "NO_PROXY": "localhost,127.0.0.1,.internal"
+      }
+    }
+  }
+}

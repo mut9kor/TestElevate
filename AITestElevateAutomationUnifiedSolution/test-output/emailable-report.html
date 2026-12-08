@@ -1,0 +1,93 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "https://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="https://www.w3.org/1999/xhtml">
+<head>
+<meta charset='utf-8'>
+<title>TestNG Report</title>
+<style type="text/css">
+table {margin-bottom:10px;border-collapse:collapse;empty-cells:show}
+td,th {border:1px solid #009;padding:.25em .5em}
+.result th {vertical-align:bottom}
+.param th {padding-left:1em;padding-right:1em}
+.param td {padding-left:.5em;padding-right:2em}
+.stripe td,.stripe th {background-color: #E6EBF9}
+.numi,.numi_attn {text-align:right}
+.total td {font-weight:bold}
+.passedodd td {background-color: #0A0}
+.passedeven td {background-color: #3F3}
+.skippedodd td {background-color: #CCC}
+.skippedodd td {background-color: #DDD}
+.failedodd td,.numi_attn {background-color: #F33}
+.failedeven td,.stripe .numi_attn {background-color: #D00}
+.stacktrace {white-space:pre;font-family:monospace}
+.totop {font-size:85%;text-align:center;border-bottom:2px solid #000}
+</style>
+</head>
+<body>
+<table cellspacing="0" cellpadding="0" class="testOverview">
+<tr><th>Test</th><th>Methods<br/>Passed</th><th>Scenarios<br/>Passed</th><th># skipped</th><th># failed</th><th>Total<br/>Time</th><th>Included<br/>Groups</th><th>Excluded<br/>Groups</th></tr>
+<tr><td style="text-align:left;padding-right:2em"><a href="#t1">Web Automation - Chrome</a></td><td class="numi">5</td><td class="numi">3</td><td class="numi">0</td><td class="numi_attn">5</td><td class="numi">321.7 seconds</td><td class="numi"></td><td class="numi"></td></tr>
+</table>
+<table cellspacing="0" cellpadding="0" class="methodOverview" id="summary">
+<tr><th>Class</th><th>Method</th><th># of<br/>Scenarios</th><th>Start</th><th>Time<br/>(ms)</th></tr>
+<tr id="t1"><th colspan="5">Web Automation - Chrome &#8212; failed</th></tr>
+<tr class="failedodd"><td rowspan="5">runners.WebChromeRunner</td><td><a href="#m1"><b>runScenario</b> (cucumber) ("Runs Cucumber Scenarios")</a></td><td class="numi">2</td><td>1791766474385</td><td class="numi">201690</td></tr><tr class="failedodd"><td><a href="#m2"><b>runScenario</b> (cucumber) ("Runs Cucumber Scenarios")</a></td><td class="numi">2</td><td>1791766474385</td><td class="numi">201690</td></tr><tr class="failedodd"><td><a href="#m3"><b>runScenario</b> (cucumber) ("Runs Cucumber Scenarios")</a></td><td class="numi">2</td><td>1791766474385</td><td class="numi">201690</td></tr><tr class="failedodd"><td><a href="#m4"><b>runScenario</b> (cucumber) ("Runs Cucumber Scenarios")</a></td><td class="numi">2</td><td>1791766474385</td><td class="numi">201690</td></tr><tr class="failedodd"><td><a href="#m5"><b>runScenario</b> (cucumber) ("Runs Cucumber Scenarios")</a></td><td class="numi">2</td><td>1791766474385</td><td class="numi">201690</td></tr>
+<tr><th colspan="5">Web Automation - Chrome &#8212; passed</th></tr>
+<tr class="passedodd"><td rowspan="5">runners.WebChromeRunner</td><td><a href="#m6"><b>runScenario</b> (cucumber) ("Runs Cucumber Scenarios")</a></td><td class="numi">3</td><td>1791766356482</td><td class="numi">287155</td></tr><tr class="passedodd"><td><a href="#m7"><b>runScenario</b> (cucumber) ("Runs Cucumber Scenarios")</a></td><td class="numi">3</td><td>1791766356482</td><td class="numi">287155</td></tr><tr class="passedodd"><td><a href="#m8"><b>runScenario</b> (cucumber) ("Runs Cucumber Scenarios")</a></td><td class="numi">3</td><td>1791766356482</td><td class="numi">287155</td></tr><tr class="passedodd"><td><a href="#m9"><b>runScenario</b> (cucumber) ("Runs Cucumber Scenarios")</a></td><td class="numi">3</td><td>1791766356482</td><td class="numi">287155</td></tr><tr class="passedodd"><td><a href="#m10"><b>runScenario</b> (cucumber) ("Runs Cucumber Scenarios")</a></td><td class="numi">3</td><td>1791766356482</td><td class="numi">287155</td></tr>
+</table>
+<h1>Web Automation - Chrome</h1>
+<h2 id="m1">runners.WebChromeRunner:runScenario</h2>
+<table cellspacing="0" cellpadding="0" class="result">
+<tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr>
+<tr class="param stripe"><td>&quot;Search for desired product, select and add to cart enter shipping details and verify Delivery Infiormation Page&quot;</td>
+<td>&quot;Bosch Online Shopping&quot;</td>
+</tr>
+<tr><td colspan="2">
+<div class="stacktrace">java.lang.AssertionError: Page mismatch — &apos;Email&apos; was not found because the browser navigated back to https://www.bosch-home.in/en/checkout/cart (expected https://www.bosch-home.in/en/checkout/step/shipping). This is a navigation issue, not a broken locator.
+	at com.bosch.automation.testbase.DriverActions.reportPageMismatchIfNavigatedAway(DriverActions.java:435)
+	at com.bosch.automation.testbase.DriverActions.enterText(DriverActions.java:319)
+	at stepdefinitions.BoschOnlineShopSteps.userEntersTextInValueAsValue(BoschOnlineShopSteps.java:138)
+	at ✽.user enters text in &quot;Email&quot; as test@gmail.com(file:///C:/Projects/AIHybridAutomationFrameworkDemo/AITestAutomationUnifiedSolution/src/test/resources/features/web/BoschOnlineShop.feature:51)
+... Removed 1 stack frames</div>
+</td></tr>
+</table>
+<p class="totop"><a href="#summary">back to summary</a></p>
+<h2 id="m2">runners.WebChromeRunner:runScenario</h2>
+<table cellspacing="0" cellpadding="0" class="result">
+<tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr>
+<tr class="param stripe"><td>&quot;Search for desired product, verify product not avaiable&quot;</td>
+<td>&quot;Bosch Online Shopping&quot;</td>
+</tr>
+<tr><td colspan="2">
+<div class="stacktrace">java.lang.AssertionError: Element not found Product not availableafter wait time 10
+	at com.bosch.automation.testbase.DriverActions.waitForElementToBeVisible(DriverActions.java:285)
+	at stepdefinitions.BoschOnlineShopSteps.userIsAbleToSeeValuePage(BoschOnlineShopSteps.java:109)
+	at ✽.user is able to see &quot;Product not available&quot; page(file:///C:/Projects/AIHybridAutomationFrameworkDemo/AITestAutomationUnifiedSolution/src/test/resources/features/web/BoschOnlineShop.feature:94)
+... Removed 1 stack frames</div>
+</td></tr>
+</table>
+<p class="totop"><a href="#summary">back to summary</a></p>
+<h2 id="m3">runners.WebChromeRunner:runScenario</h2>
+<table cellspacing="0" cellpadding="0" class="result">
+<tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr>
+<tr class="param stripe"><td>&quot;Search for desired product and verify location page&quot;</td>
+<td>&quot;Bosch Online Shopping&quot;</td>
+</tr>
+</table>
+<p class="totop"><a href="#summary">back to summary</a></p>
+<h2 id="m4">runners.WebChromeRunner:runScenario</h2>
+<table cellspacing="0" cellpadding="0" class="result">
+<tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr>
+<tr class="param stripe"><td>&quot;Search for desired product, select and add to cart enter shipping details and verify payment page&quot;</td>
+<td>&quot;Bosch Online Shopping&quot;</td>
+</tr>
+</table>
+<p class="totop"><a href="#summary">back to summary</a></p>
+<h2 id="m5">runners.WebChromeRunner:runScenario</h2>
+<table cellspacing="0" cellpadding="0" class="result">
+<tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr>
+<tr class="param stripe"><td>&quot;Verify Outlet locations&quot;</td>
+<td>&quot;Bosch Online Shopping&quot;</td>
+</tr>
+</table>
+<p class="totop"><a href="#summary">back to summary</a></p>
+</body></html>

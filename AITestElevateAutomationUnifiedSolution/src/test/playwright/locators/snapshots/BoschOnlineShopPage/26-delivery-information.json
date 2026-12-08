@@ -1,0 +1,14 @@
+{
+  "url": "https://www.bosch-home.in/en/checkout/step/shipping",
+  "title": "Shipping Information | Checkout | BOSCH",
+  "capturedAt": "2026-10-11T18:11:43.000Z",
+  "note": "Compact capture after Save (step 26 - Delivery Information section); candidates limited to controls and headings.",
+  "candidates": [
+    { "tag": "h2", "type": "", "role": "heading", "name": "Delivery Information", "testId": "", "label": "", "placeholder": "", "id": "", "nameAttr": "", "css": "h2" },
+    { "tag": "h2", "type": "", "role": "heading", "name": "Invoice Address", "testId": "", "label": "", "placeholder": "", "id": "", "nameAttr": "", "css": "h2" },
+    { "tag": "h2", "type": "", "role": "heading", "name": "How would you like to receive your parcel?", "testId": "", "label": "", "placeholder": "", "id": "", "nameAttr": "", "css": "h2" },
+    { "tag": "button", "type": "submit", "role": "button", "name": "Continue", "testId": "continue-button", "label": "", "placeholder": "", "id": "", "nameAttr": "", "css": "" },
+    { "tag": "textarea", "type": "", "role": "textbox", "name": "Delivery Remarks", "testId": "delivery-text-input", "label": "Delivery Remarks", "placeholder": "", "id": "delivery-text-input", "nameAttr": "deliveryText", "css": "" }
+  ]
+}
+

@@ -1,0 +1,71 @@
+{
+  "page": "BoschOnlineShopPage",
+  "baseUrl": "https://www.bosch-home.in/",
+  "snapshots": [
+    {
+      "file": "01-accept-all.json",
+      "url": "https://www.bosch-home.in/en"
+    },
+    {
+      "file": "01-home.json",
+      "url": "https://www.bosch-home.in/en"
+    },
+    {
+      "file": "02-home-appliances.json",
+      "url": "https://www.bosch-home.in/en"
+    },
+    {
+      "file": "03-search.json",
+      "url": "https://www.bosch-home.in/en"
+    },
+    {
+      "file": "04-search.json",
+      "url": "https://www.bosch-home.in/en"
+    },
+    {
+      "file": "05-add-to-cart.json",
+      "url": "https://www.bosch-home.in/en/search?term=Series+6+washing+machine&empathyOrigin=search_box&tab=shop"
+    },
+    {
+      "file": "06-upgrade-your-product.json",
+      "url": "https://www.bosch-home.in/en/search?term=Series+6+washing+machine&empathyOrigin=search_box&tab=shop"
+    },
+    {
+      "file": "07-continue-to-cart.json",
+      "url": "https://www.bosch-home.in/en/search?term=Series+6+washing+machine&empathyOrigin=search_box&tab=shop"
+    },
+    {
+      "file": "08-your-location.json",
+      "url": "https://www.bosch-home.in/en/checkout/cart"
+    },
+    {
+      "file": "09-post-code.json",
+      "url": "https://www.bosch-home.in/en/checkout/cart"
+    },
+    {
+      "file": "10-apply-pin-code.json",
+      "url": "https://www.bosch-home.in/en/checkout/cart"
+    },
+    {
+      "file": "11-continue-to-checkout.json",
+      "url": "https://www.bosch-home.in/en/checkout/cart"
+    },
+    {
+      "file": "12-shipping-information.json",
+      "url": "https://www.bosch-home.in/en/checkout/step/shipping"
+    },
+    {
+      "file": "26-delivery-information.json",
+      "url": "https://www.bosch-home.in/en/checkout/step/shipping"
+    },
+    {
+      "file": "28-payment-information.json",
+      "url": "https://www.bosch-home.in/en/checkout/step/payment"
+    }
+  ],
+  "total": 28,
+  "resolvedCount": 28,
+  "unresolvedCount": 0,
+  "unresolved": [],
+  "resolvedAt": "2026-10-11T18:12:24.847Z"
+}

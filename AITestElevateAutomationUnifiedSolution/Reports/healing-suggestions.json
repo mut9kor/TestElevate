@@ -1,0 +1,66 @@
+{
+  "Continue||By.xpath: //*[self::button or self::a][normalize-space()='Continue']": {
+    "healed": "By.xpath: //*[normalize-space(text())='Continue']",
+    "original": "By.xpath: //*[self::button or self::a][normalize-space()='Continue']",
+    "suggestedAt": "2026-10-12 06:27:19",
+    "page": "https://www.bosch-home.in/en/checkout/step/summary",
+    "elementName": "Continue",
+    "status": "pending"
+  },
+  "Shipping Information||By.xpath: //*[self::h1 or self::h2 or self::h3 or self::p or self::div][normalize-space()='Shipping Information']": {
+    "healed": "By.cssSelector: [data-testid='tax-information']",
+    "original": "By.xpath: //*[self::h1 or self::h2 or self::h3 or self::p or self::div][normalize-space()='Shipping Information']",
+    "suggestedAt": "2026-10-12 02:26:17",
+    "page": "https://www.bosch-home.in/en/checkout/cart",
+    "elementName": "Shipping Information",
+    "status": "pending"
+  },
+  "Continue as Guest||By.xpath: //*[self::button or self::a][normalize-space()='Continue as Guest']": {
+    "healed": "By.cssSelector: [data-testid='continue-as-guest-button']",
+    "original": "By.xpath: //*[self::button or self::a][normalize-space()='Continue as Guest']",
+    "suggestedAt": "2026-10-12 06:25:31",
+    "page": "https://www.bosch-home.in/en/checkout/cart",
+    "elementName": "Continue as Guest",
+    "status": "pending"
+  },
+  "Add to cart Mixer Grinder TrueMixx Pro 1000 W Dark grey metallic ||By.xpath: //button[@data-testid='add-to-cart-button' and @aria-label='Add to cart Mixer Grinder TrueMixx Pro 1000 W Dark grey metallic ' and not(@disabled)]": {
+    "healed": "By.cssSelector: [data-testid*='cart-button']",
+    "original": "By.xpath: //button[@data-testid='add-to-cart-button' and @aria-label='Add to cart Mixer Grinder TrueMixx Pro 1000 W Dark grey metallic ' and not(@disabled)]",
+    "suggestedAt": "2026-10-12 04:50:57",
+    "page": "https://www.bosch-home.in/en",
+    "elementName": "Add to cart Mixer Grinder TrueMixx Pro 1000 W Dark grey metallic ",
+    "status": "pending"
+  },
+  "Email||By.xpath: //input[@id='deliveryAddress.emai']": {
+    "healed": "By.cssSelector: [data-testid='configurable-form-input-deliveryAddress-email']",
+    "original": "By.xpath: //input[@id='deliveryAddress.emai']",
+    "suggestedAt": "2026-10-12 06:27:10",
+    "page": "https://www.bosch-home.in/en/checkout/step/shipping",
+    "elementName": "Email",
+    "status": "pending"
+  },
+  "Post Code||By.xpath: //input[contains(@placeholder,'postal code') or contains(@placeholder,'Pin Code') or contains(@id,'pincode') or contains(@name,'pincode')]": {
+    "healed": "By.id: location-drawer-postal-code-input",
+    "original": "By.xpath: //input[contains(@placeholder,'postal code') or contains(@placeholder,'Pin Code') or contains(@id,'pincode') or contains(@name,'pincode')]",
+    "suggestedAt": "2026-10-12 06:25:21",
+    "page": "https://www.bosch-home.in/en/checkout/cart",
+    "elementName": "Post Code",
+    "status": "pending"
+  },
+  "Experience Bosch||By.xpath: //*[self::button or self::a][normalize-space()='Experience Bosch']": {
+    "healed": "By.xpath: //*[@role='button'][contains(.,'Experience Bosch')]",
+    "original": "By.xpath: //*[self::button or self::a][normalize-space()='Experience Bosch']",
+    "suggestedAt": "2026-10-12 07:07:04",
+    "page": "https://www.bosch-home.in/en",
+    "elementName": "Experience Bosch",
+    "status": "pending"
+  },
+  "Shipping Information||By.cssSelector: [data-testid='tax-information']": {
+    "healed": "By.xpath: //*[normalize-space(text())='Shipping Information']",
+    "original": "By.cssSelector: [data-testid='tax-information']",
+    "suggestedAt": "2026-10-12 02:27:52",
+    "page": "https://www.bosch-home.in/en/checkout/step/shipping",
+    "elementName": "Shipping Information",
+    "status": "pending"
+  }
+}

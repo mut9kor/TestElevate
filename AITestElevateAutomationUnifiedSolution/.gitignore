@@ -1,0 +1,18 @@
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+# Playwright CLI output (may contain credentials)
+.playwright-cli/
+
+# Auto-generated locator artifacts
+src/test/playwright/locators/*.suggested.json
+
+# Failure-analysis run artifacts (pending-locator-fixes.json IS committed - it is the audit trail)
+Reports/healing-review-*.html
+Reports/failure-analysis.json
+Reports/playwright-results.json
+Reports/current-run-id.txt

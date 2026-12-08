@@ -1,0 +1,20 @@
+{
+  "BoschOnlineShopPage.postCodeInput": {
+    "original": "page.getByLabel('Post Code')",
+    "healed": {
+      "kind": "role",
+      "value": "textbox",
+      "name": "Enter pin code",
+      "exact": true,
+      "elementName": "Post Code",
+      "fieldName": "postCodeInput",
+      "pageObject": "BoschOnlineShopPage"
+    },
+    "healedAt": "2026-09-30T15:49:12.614Z",
+    "healCount": 1,
+    "page": "https://www.bosch-home.in/en/checkout/cart",
+    "elementName": "Post Code",
+    "pageObject": "BoschOnlineShopPage",
+    "field": "postCodeInput"
+  }
+}

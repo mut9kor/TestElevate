@@ -1,0 +1,42 @@
+{
+  "name": "aihybridproject",
+  "version": "1.0.0",
+  "description": "TODO: Give a short introduction of your project. Let this section explain the objectives or the motivation behind this project.",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test --project=chromium",
+    "test:bosch": "playwright test BoschOnlineShop --project=chromium",
+    "test:headed": "playwright test --project=chromium --headed",
+    "test:debug": "playwright test --project=chromium --debug",
+    "test:nohealing": "cross-env Enable_Self_Healing=false Enable_MCP_Repair=false playwright test --project=chromium",
+    "test:noproxy": "cross-env NO_PROXY_MODE=1 playwright test --project=chromium",
+    "test:bosch:noproxy": "cross-env NO_PROXY_MODE=1 playwright test BoschOnlineShop --project=chromium",
+    "proxy:check": "node tools/proxy-check.js",
+    "digest:function": "node tools/dom-digest.js",
+    "resolve:locators": "node tools/resolve-locators.js",
+    "inject:locators": "node tools/inject-locators.js",
+    "codegen:locators": "npm run resolve:locators && npm run inject:locators",
+    "heal:accept": "node tools/heal-accept.js",
+    "heal:analyze": "run-failure-analysis-playwright.bat",
+    "browsers:install": "playwright install --with-deps chromium",
+    "browsers:check": "node -e \"const{chromium}=require('@playwright/test');chromium.launch({channel:process.env.CHROME_CHANNEL||'chrome'}).then(async b=>{console.log('OK',b.version());await b.close()}).catch(e=>{console.error('FAIL',e.message);process.exit(1)})\"",
+    "report": "playwright show-report"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://mtuds.visualstudio.com/mtuGo/_git/RRPS.Go.Test.Automation.APIWebMobile"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/mcp": "^0.0.83",
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^26.2.0",
+    "cross-env": "^7.0.3"
+  },
+  "dependencies": {
+    "properties-reader": "^3.0.1"
+  }
+}

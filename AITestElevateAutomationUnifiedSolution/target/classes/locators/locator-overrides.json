@@ -1,0 +1,72 @@
+{
+  "Dropdown Button||By.xpath: //button[contains(., 'Select your title') or @data-testid='configurable-form-select-deliveryAddress-title']": {
+    "healed": "By.cssSelector: [data-testid='configurable-form-select-deliveryAddress-title']",
+    "original": "By.xpath: //button[contains(., 'Select your title') or @data-testid='configurable-form-select-deliveryAddress-title']",
+    "healCount": 4,
+    "page": "https://www.bosch-home.in/en/checkout/step/shipping",
+    "healedAt": "2026-08-05 20:23:34"
+  },
+  "Continue Button||By.xpath: //*[normalize-space(text())='Continue']": {
+    "healed": "By.xpath: //*[normalize-space(text())='Continue']",
+    "original": "By.xpath: //*[normalize-space(text())='Continue']",
+    "healCount": 1,
+    "page": "https://www.bosch-home.in/en/checkout/step/summary",
+    "healedAt": "2026-08-11 12:05:51"
+  },
+  "Location Post Code Input||By.xpath: //input[contains(@placeholder,'postal code') or contains(@placeholder,'Pin Code') or contains(@id,'pincode') or contains(@name,'pincode')]": {
+    "healed": "By.id: location-drawer-postal-code-input",
+    "original": "By.xpath: //input[contains(@placeholder,'postal code') or contains(@placeholder,'Pin Code') or contains(@id,'pincode') or contains(@name,'pincode')]",
+    "healCount": 25,
+    "page": "https://www.bosch-home.in/en/checkout/cart",
+    "healedAt": "2026-08-14 16:01:56"
+  },
+  "Payment Information page||By.xpath: //*[contains(text(), 'Please enter your payment info') or contains(text(), 'Payment') or contains(text(), 'payment') or contains(text(), 'card number')]": {
+    "healed": "By.cssSelector: [data-testid='tax-information']",
+    "original": "By.xpath: //*[contains(text(), 'Please enter your payment info') or contains(text(), 'Payment') or contains(text(), 'payment') or contains(text(), 'card number')]",
+    "healCount": 2,
+    "page": "https://www.bosch-home.in/en/checkout/step/summary",
+    "healedAt": "2026-08-11 10:18:54"
+  },
+  "Shipping Information page||By.xpath: //*[text()='Shipping Information' or contains(., 'Shipping Information')]": {
+    "healed": "By.cssSelector: [data-testid='tax-information']",
+    "original": "By.xpath: //*[text()='Shipping Information' or contains(., 'Shipping Information')]",
+    "healCount": 3,
+    "page": "https://www.bosch-home.in/en/checkout/cart",
+    "healedAt": "2026-08-11 09:41:21"
+  },
+  "Product Link: Series 6 washing machine, front loader 9 kg 1200 rpm||By.xpath: //a[contains(@class, 'link') or @href][contains(., 'WGA1420SIN') or contains(., '9 kg') or contains(., '1200 rpm')]": {
+    "healed": "By.cssSelector: [data-testid='keyword-section-series 6 washing machine front loader 9 kg']",
+    "original": "By.xpath: //a[contains(@class, 'link') or @href][contains(., 'WGA1420SIN') or contains(., '9 kg') or contains(., '1200 rpm')]",
+    "healCount": 1,
+    "page": "https://www.bosch-home.in/en",
+    "healedAt": "2026-08-11 19:52:53"
+  },
+  "Continue Button||By.xpath: //button[contains(text(), 'Continue') or contains(., 'Continue')]": {
+    "healed": "By.xpath: //*[normalize-space(text())='Continue']",
+    "original": "By.xpath: //button[contains(text(), 'Continue') or contains(., 'Continue')]",
+    "healCount": 5,
+    "page": "https://www.bosch-home.in/en/checkout/step/summary",
+    "healedAt": "2026-08-11 18:34:32"
+  },
+  "Delivery Information / Continue button||By.xpath: //button[contains(text(), 'Continue') or contains(., 'Continue')]": {
+    "healed": "By.cssSelector: [data-testid='continue-button']",
+    "original": "By.xpath: //button[contains(text(), 'Continue') or contains(., 'Continue')]",
+    "healCount": 1,
+    "page": "https://www.bosch-home.in/en/checkout/step/shipping",
+    "healedAt": "2026-08-13 20:37:10"
+  },
+  "Select Option: Yes||By.xpath: //div[@role='option' and (text()='Yes' or .='Yes' or contains(., 'Yes'))]": {
+    "healed": "By.cssSelector: [data-testid='location-selector']",
+    "original": "By.xpath: //div[@role='option' and (text()='Yes' or .='Yes' or contains(., 'Yes'))]",
+    "healCount": 1,
+    "page": "https://www.bosch-home.in/en/checkout/cart",
+    "healedAt": "2026-08-12 13:32:18"
+  },
+  "Select Option:  Yes||By.xpath: //div[@role='option' and (text()=' Yes' or .=' Yes' or contains(., ' Yes'))]": {
+    "healed": "By.cssSelector: [data-testid='configurable-form-select-deliveryAddress-elevatorAvailable']",
+    "original": "By.xpath: //div[@role='option' and (text()=' Yes' or .=' Yes' or contains(., ' Yes'))]",
+    "healCount": 2,
+    "page": "https://www.bosch-home.in/en/checkout/step/shipping",
+    "healedAt": "2026-08-05 13:29:28"
+  }
+}

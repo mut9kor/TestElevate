@@ -1,0 +1,12 @@
+{
+  "url": "https://www.bosch-home.in/en/checkout/step/payment",
+  "title": "Payment | Checkout | BOSCH",
+  "capturedAt": "2026-10-11T18:12:05.000Z",
+  "note": "Compact capture of the payment page (step 28).",
+  "candidates": [
+    { "tag": "h1", "type": "", "role": "heading", "name": "Please enter your payment information", "testId": "", "label": "", "placeholder": "", "id": "", "nameAttr": "", "css": "h1" },
+    { "tag": "h2", "type": "", "role": "heading", "name": "How would you like to pay?", "testId": "", "label": "", "placeholder": "", "id": "", "nameAttr": "", "css": "h2" },
+    { "tag": "button", "type": "submit", "role": "button", "name": "Buy now", "testId": "continue-button", "label": "", "placeholder": "", "id": "", "nameAttr": "", "css": "" }
+  ]
+}
+

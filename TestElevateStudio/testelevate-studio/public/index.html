@@ -1,1 +1,672 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TestElevate Studio</title>
+  <style>
+    :root {
+      font-family: "Segoe UI", Arial, sans-serif;
+      color: #202b3c;
+      background: #f2f5f9;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+      --blue: #2f6fd6;
+      --border: #e2e8f0;
+      --muted: #65748b;
+    }
+
+    * { box-sizing: border-box; }
+
+    body { margin: 0; min-width: 320px; height: 100vh; overflow: hidden; display: flex; flex-direction: column; }
+    .page-header { flex: 0 0 auto; }
+
+    .page-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 76px;
+      padding: 16px 28px;
+      background: #fff;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .brand { display: flex; align-items: center; gap: 12px; }
+
+    .brand-mark {
+      display: grid;
+      width: 38px;
+      height: 38px;
+      place-items: center;
+      border-radius: 11px;
+      background: var(--blue);
+      color: white;
+      font-size: 19px;
+      font-weight: 700;
+    }
+
+    h1 { margin: 0; font-size: 22px; letter-spacing: -.3px; }
+    .header-note { color: var(--muted); font-size: 13px; }
+
+    main { flex: 1; min-height: 0; width: 100%; max-width: 1600px; margin: 0 auto; padding: 24px; display: flex; }
+
+    .workspace {
+      display: grid;
+      grid-template-columns: minmax(310px, .98fr) minmax(190px, .62fr) minmax(420px, 1.4fr);
+      gap: 18px;
+      align-items: stretch;
+      flex: 1;
+      min-height: 0;
+      height: 100%;
+    }
+
+    .panel {
+      min-width: 0;
+      min-height: 0;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      border: 1px solid #e8edf4;
+      border-radius: 14px;
+      background: #fff;
+      box-shadow: 0 5px 18px rgba(31, 51, 79, .07);
+    }
+
+    .panel-heading {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 20px 20px 16px;
+      border-bottom: 1px solid #edf1f6;
+    }
+
+    .panel-heading h2 { margin: 0; font-size: 17px; }
+    .panel-subtitle { margin: 6px 0 0; color: var(--muted); font-size: 12px; }
+
+    .case-tools {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 20px;
+      color: var(--muted);
+      font-size: 12px;
+      border-bottom: 1px solid #edf1f6;
+    }
+
+    .framework-picker { display: inline-flex; align-items: center; gap: 8px; color: #34445a; font-weight: 600; }
+    .framework-picker select {
+      max-width: 100%;
+      padding: 9px 11px;
+      border: 1.5px solid #b8d5fa;
+      border-radius: 8px;
+      background: #fff;
+      color: #26364d;
+      font: inherit;
+      font-weight: 500;
+      transition: border-color .15s ease, box-shadow .15s ease;
+    }
+
+    .framework-picker select:focus-visible {
+      outline: none;
+      border-color: var(--blue);
+      box-shadow: 0 0 0 3px rgba(47, 111, 214, .16);
+    }
+
+    .case-list, .script-list { display: grid; gap: 12px; padding: 14px; align-content: start; }
+    .panel-heading, .case-tools { flex: 0 0 auto; }
+    .case-list, .script-list { flex: 1 1 auto; min-height: 0; overflow-y: auto; scroll-behavior: smooth; }
+    .case-list::-webkit-scrollbar, .script-list::-webkit-scrollbar { width: 8px; }
+    .case-list::-webkit-scrollbar-thumb, .script-list::-webkit-scrollbar-thumb { background: #c5d3e8; border-radius: 8px; }
+    .case-list::-webkit-scrollbar-thumb:hover, .script-list::-webkit-scrollbar-thumb:hover { background: #9fb6da; }
+    .case-list::-webkit-scrollbar-track, .script-list::-webkit-scrollbar-track { background: transparent; }
+    .case-list, .script-list { scrollbar-width: thin; scrollbar-color: #c5d3e8 transparent; }
+
+    .case-card, .script-card {
+      min-width: 0;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: #fff;
+      transition: border-color .16s ease, box-shadow .16s ease, opacity .2s ease;
+    }
+
+    .case-card { padding: 13px; cursor: pointer; }
+    .case-card:hover, .script-card:hover { border-color: #b7ccef; }
+    .case-card.is-selected, .script-card.is-selected {
+      border-color: var(--blue);
+      box-shadow: 0 0 0 2px rgba(47, 111, 214, .12);
+    }
+
+    .case-topline { display: flex; align-items: flex-start; gap: 9px; }
+    .case-title-wrap { min-width: 0; flex: 1; }
+    .case-title { margin: 0; font-size: 13px; line-height: 1.45; }
+    .case-id { margin-right: 4px; color: #243650; font-weight: 700; }
+
+    .priority-tag, .tool-tag {
+      display: inline-flex;
+      align-items: center;
+      flex: 0 0 auto;
+      padding: 4px 8px;
+      border-radius: 999px;
+      background: #edf4ff;
+      color: #285db4;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .2px;
+    }
+
+    details { margin-top: 11px; }
+    summary { color: #465872; cursor: pointer; font-size: 12px; font-weight: 600; }
+    .steps { display: grid; gap: 10px; margin: 10px 0 0; padding-left: 24px; }
+    .steps li { padding-left: 2px; color: #34445a; font-size: 12px; line-height: 1.5; }
+    .expected { display: block; margin-top: 3px; color: var(--muted); }
+    .expected strong { color: #4a5b71; }
+
+    .middle-panel { display: flex; flex-direction: column; }
+    .middle-content {
+      display: flex;
+      flex: 1;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 22px;
+      padding: 22px;
+      text-align: center;
+    }
+
+    .run-button {
+      width: 100%;
+      min-height: 52px;
+      border: 0;
+      border-radius: 9px;
+      background: var(--blue);
+      color: #fff;
+      cursor: pointer;
+      font: inherit;
+      font-size: 16px;
+      font-weight: 700;
+      box-shadow: 0 5px 12px rgba(47, 111, 214, .2);
+      transition: background .15s ease, transform .15s ease;
+    }
+
+    .run-button:hover:not(:disabled) { background: #245ebc; transform: translateY(-1px); }
+    .run-button:disabled { cursor: not-allowed; opacity: .7; }
+    .status { min-height: 40px; margin: 0; color: var(--muted); font-size: 13px; line-height: 1.5; }
+    .status.error { color: #b42318; }
+    .status-row { display: flex; align-items: center; justify-content: center; gap: 9px; }
+    .button-spinner {
+      display: inline-block;
+      flex: 0 0 auto;
+      width: 15px;
+      height: 15px;
+      border: 2px solid rgba(255, 255, 255, .45);
+      border-top-color: #fff;
+      border-radius: 50%;
+      animation: spin .7s linear infinite;
+    }
+
+    .button-spinner[hidden] { display: none; }
+    .run-button { display: flex; align-items: center; justify-content: center; gap: 9px; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .scripts-panel { display: flex; flex-direction: column; }
+    .empty-placeholder {
+      display: grid;
+      flex: 1;
+      min-height: 240px;
+      place-items: center;
+      padding: 28px;
+      color: #78869a;
+      font-size: 14px;
+      text-align: center;
+    }
+
+    .empty-icon {
+      display: grid;
+      width: 52px;
+      height: 52px;
+      margin: 0 auto 12px;
+      place-items: center;
+      border-radius: 15px;
+      background: #f0f5fd;
+      color: var(--blue);
+      font-size: 24px;
+    }
+
+    .script-card { padding: 15px; opacity: 0; transform: translateY(6px); }
+    .script-card.fade-in { animation: reveal .28s ease forwards; }
+    @keyframes reveal { to { opacity: 1; transform: translateY(0); } }
+    .script-meta { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .script-label { margin: 0; font-size: 13px; font-weight: 700; }
+    .script-title { margin: 8px 0 11px; color: #465872; font-size: 13px; line-height: 1.45; }
+    .script-stats { color: var(--muted); font-size: 11px; }
+    .script-details { padding-top: 10px; border-top: 1px solid #edf1f6; }
+    .script-actions { display: flex; justify-content: flex-end; margin-bottom: 9px; }
+
+    .copy-button {
+      padding: 6px 10px;
+      border: 1px solid #d7e1ef;
+      border-radius: 6px;
+      background: #fff;
+      color: #34445a;
+      cursor: pointer;
+      font: inherit;
+      font-size: 11px;
+      font-weight: 600;
+    }
+
+    .copy-button:hover { border-color: var(--blue); color: var(--blue); }
+    pre {
+      max-height: 360px;
+      overflow: auto;
+      margin: 0;
+      padding: 14px;
+      border-radius: 8px;
+      background: #172235;
+      color: #e5edf8;
+      font: 11px/1.55 Consolas, "Courier New", monospace;
+      tab-size: 2;
+      white-space: pre;
+    }
+
+    .loading-state { padding: 22px; color: var(--muted); text-align: center; font-size: 13px; }
+
+    @media (max-width: 1100px) {
+      .workspace { grid-template-columns: minmax(280px, 1fr) minmax(180px, .65fr) minmax(340px, 1.2fr); gap: 12px; }
+      main { padding: 16px; }
+      .panel-heading { padding-right: 15px; padding-left: 15px; }
+      .case-list, .script-list { padding: 10px; }
+    }
+
+    @media (max-width: 900px) {
+      body { height: auto; overflow: auto; }
+      main { display: block; }
+      .workspace { grid-template-columns: 1fr; height: auto; }
+      .panel { min-height: auto; height: auto; }
+      .case-list, .script-list { max-height: 70vh; overflow: auto; }
+      .middle-content { padding: 22px; }
+      .run-button { max-width: 320px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="page-header">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">T</div>
+      <h1>TestElevate Studio</h1>
+    </div>
+    <div class="header-note">Manual cases for Selenium and Playwright</div>
+  </header>
+
+  <main>
+    <div class="workspace">
+      <section class="panel" aria-labelledby="manual-heading">
+        <div class="panel-heading">
+          <div>
+            <h2 id="manual-heading">Manual Test Cases</h2>
+            <p class="panel-subtitle">Select a suite to preview manual testcases</p>
+          </div>
+        </div>
+        <div class="case-tools">
+          <label class="framework-picker" for="automation-framework">
+            Test Suite
+            <select id="automation-framework">
+              <option value="selenium">Selenium Test Cases</option>
+              <option value="playwright" selected>Playwright Test Cases</option>
+            </select>
+          </label>
+          <span id="case-count" aria-live="polite">0 test cases | 0 steps</span>
+        </div>
+        <div id="case-list" class="case-list">
+          <div class="loading-state">Select a test case type to view available test cases.</div>
+        </div>
+      </section>
+
+      <section class="panel middle-panel" aria-labelledby="runner-heading">
+        <div class="panel-heading">
+          <div>
+            <h2 id="runner-heading">Script Generator</h2>
+            <p class="panel-subtitle">Generate artifacts for the selected framework</p>
+          </div>
+        </div>
+        <div class="middle-content">
+          <button id="run-selenium-button" class="run-button" type="button" disabled>
+            Run Selenium <span id="selenium-spinner" class="button-spinner" hidden aria-hidden="true"></span>
+          </button>
+          <button id="run-playwright-button" class="run-button" type="button" disabled>
+            Run Playwright <span id="playwright-spinner" class="button-spinner" hidden aria-hidden="true"></span>
+          </button>
+          <div class="status-row">
+            <p id="status" class="status" role="status" aria-live="polite">Choose a test suite on the left to enable generation.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel scripts-panel" aria-labelledby="scripts-heading">
+        <div class="panel-heading">
+          <div>
+            <h2 id="scripts-heading">Automation Scripts</h2>
+            <p class="panel-subtitle">Generated artifacts and workflow status</p>
+          </div>
+        </div>
+        <div id="script-list" class="empty-placeholder">
+          <div><div class="empty-icon" aria-hidden="true">{ }</div>Generated artifacts will appear here</div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script>
+    const caseList = document.querySelector('#case-list');
+    const caseCount = document.querySelector('#case-count');
+    const frameworkSelect = document.querySelector('#automation-framework');
+    const runSeleniumButton = document.querySelector('#run-selenium-button');
+    const runPlaywrightButton = document.querySelector('#run-playwright-button');
+    const seleniumSpinner = document.querySelector('#selenium-spinner');
+    const playwrightSpinner = document.querySelector('#playwright-spinner');
+    const statusLine = document.querySelector('#status');
+    const scriptList = document.querySelector('#script-list');
+    let manualCases = [];
+    let loadVersion = 0;
+    let isLoadingCases = false;
+    let isGenerating = false;
+
+    function updateRunButtons() {
+      const canRun = !isLoadingCases && !isGenerating && manualCases.length > 0;
+      runSeleniumButton.disabled = !canRun || frameworkSelect.value !== 'selenium';
+      runPlaywrightButton.disabled = !canRun || frameworkSelect.value !== 'playwright';
+      document.querySelectorAll('.case-card').forEach((card) => {
+        card.classList.toggle('is-selected', card.dataset.id === window.activeCaseId);
+      });
+    }
+
+    function selectCase(id) {
+      window.activeCaseId = id;
+      document.querySelectorAll('.case-card').forEach((item) => {
+        const match = item.dataset.id === id;
+        item.classList.toggle('is-selected', match);
+        if (match) {
+          item.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+      });
+    }
+
+    function renderManualCases() {
+      caseList.replaceChildren();
+      let totalSteps = 0;
+
+      for (const testCase of manualCases) {
+        totalSteps += testCase.steps.length;
+        const card = document.createElement('article');
+        card.className = 'case-card';
+        card.dataset.id = testCase.id;
+        card.tabIndex = 0;
+
+        const top = document.createElement('div');
+        top.className = 'case-topline';
+        const titleWrap = document.createElement('div');
+        titleWrap.className = 'case-title-wrap';
+        const title = document.createElement('p');
+        title.className = 'case-title';
+        const idSpan = document.createElement('span');
+        idSpan.className = 'case-id';
+        idSpan.textContent = testCase.id;
+        title.append(idSpan, document.createTextNode(testCase.title));
+        titleWrap.append(title);
+        const priority = document.createElement('span');
+        priority.className = 'priority-tag';
+        priority.textContent = testCase.tags.match(/\bP\d+\b/i)?.[0] ?? 'Priority';
+        top.append(titleWrap, priority);
+
+        const details = document.createElement('details');
+        const summary = document.createElement('summary');
+        summary.textContent = `Steps (${testCase.steps.length})`;
+        const list = document.createElement('ol');
+        list.className = 'steps';
+
+        for (const step of testCase.steps) {
+          const item = document.createElement('li');
+          item.value = step.no;
+          item.append(document.createTextNode(step.action));
+          if (step.expected) {
+            const expected = document.createElement('span');
+            expected.className = 'expected';
+            const label = document.createElement('strong');
+            label.textContent = 'Expected: ';
+            expected.append(label, document.createTextNode(step.expected));
+            item.append(expected);
+          }
+          list.append(item);
+        }
+
+        details.append(summary, list);
+        card.append(top, details);
+        card.addEventListener('click', () => selectCase(testCase.id));
+        card.addEventListener('keydown', (event) => {
+          if (event.target === card && (event.key === 'Enter' || event.key === ' ')) {
+            event.preventDefault();
+            selectCase(testCase.id);
+          }
+        });
+        caseList.append(card);
+      }
+
+      caseCount.textContent = `${manualCases.length} test cases | ${totalSteps} steps`;
+      if (manualCases.length === 0) {
+        const message = document.createElement('div');
+        message.className = 'loading-state';
+        message.textContent = 'Select a test case type to view available test cases.';
+        caseList.append(message);
+      }
+      updateRunButtons();
+    }
+
+    function showScriptsPlaceholder(messageText = 'Generated artifacts will appear here') {
+      scriptList.className = 'empty-placeholder';
+      scriptList.replaceChildren();
+      const wrapper = document.createElement('div');
+      const icon = document.createElement('div');
+      icon.className = 'empty-icon';
+      icon.setAttribute('aria-hidden', 'true');
+      icon.textContent = '{ }';
+      wrapper.append(icon, document.createTextNode(messageText));
+      scriptList.append(wrapper);
+    }
+
+    function showGenerationResults(result) {
+      scriptList.className = 'script-list';
+      scriptList.replaceChildren();
+      const card = document.createElement('article');
+      card.className = 'script-card fade-in';
+      const heading = document.createElement('p');
+      heading.className = 'script-title';
+      heading.textContent = result.status;
+      card.append(heading);
+
+      if (result.artifacts?.length) {
+        const label = document.createElement('p');
+        label.className = 'script-label';
+        label.textContent = 'Generated artifacts';
+        const list = document.createElement('ul');
+        for (const artifactPath of result.artifacts) {
+          const item = document.createElement('li');
+          item.textContent = artifactPath;
+          list.append(item);
+        }
+        card.append(label, list);
+      } else {
+        const message = document.createElement('p');
+        message.className = 'script-stats';
+        message.textContent = 'The workflow completed but reported no artifact paths.';
+        card.append(message);
+      }
+
+      if (Array.isArray(result.unresolvedLocators) && result.unresolvedLocators.length > 0) {
+        const label = document.createElement('p');
+        label.className = 'script-label';
+        label.textContent = 'Unresolved locators';
+        const list = document.createElement('ul');
+        for (const locator of result.unresolvedLocators) {
+          const item = document.createElement('li');
+          item.textContent = locator;
+          list.append(item);
+        }
+        card.append(label, list);
+      }
+
+      scriptList.append(card);
+    }
+
+    function showGenerationError(error) {
+      scriptList.className = 'script-list';
+      scriptList.replaceChildren();
+      const card = document.createElement('article');
+      card.className = 'script-card fade-in';
+      const message = document.createElement('p');
+      message.className = 'status error';
+      message.textContent = error.message;
+      card.append(message);
+
+      if (error.details) {
+        const details = document.createElement('details');
+        details.className = 'script-details';
+        const summary = document.createElement('summary');
+        summary.textContent = 'View Maven/Java output';
+        const output = document.createElement('pre');
+        output.textContent = error.details;
+        details.append(summary, output);
+        card.append(details);
+      }
+      scriptList.append(card);
+    }
+
+    async function loadManualCases() {
+      const framework = frameworkSelect.value;
+      const requestVersion = ++loadVersion;
+      manualCases = [];
+      window.activeCaseId = undefined;
+      caseCount.textContent = '0 test cases | 0 steps';
+      caseList.replaceChildren();
+      showScriptsPlaceholder();
+      statusLine.classList.remove('error');
+      if (!framework) {
+        isLoadingCases = false;
+        const message = document.createElement('div');
+        message.className = 'loading-state';
+        message.textContent = 'Select a test case type to view available test cases.';
+        caseList.append(message);
+        statusLine.textContent = 'Choose a test suite on the left to enable generation.';
+        updateRunButtons();
+        return;
+      }
+
+      isLoadingCases = true;
+      const loadingMessage = document.createElement('div');
+      loadingMessage.className = 'loading-state';
+      loadingMessage.textContent = 'Loading manual test cases...';
+      caseList.append(loadingMessage);
+      statusLine.textContent = `Loading ${framework} test cases...`;
+      updateRunButtons();
+
+      try {
+        const response = await fetch(`/api/manual?framework=${encodeURIComponent(framework)}`);
+        const result = await response.json();
+        if (!response.ok) {
+          throw new Error(result.error ?? 'Unable to load manual test cases.');
+        }
+        if (requestVersion !== loadVersion) {
+          return;
+        }
+        if (!Array.isArray(result)) {
+          throw new Error('The server returned an invalid test-case list.');
+        }
+        manualCases = result;
+        isLoadingCases = false;
+        renderManualCases();
+        statusLine.textContent = result.length > 0
+          ? `${framework === 'playwright' ? 'Playwright' : 'Selenium'} suite ready. ${result.length} test cases loaded.`
+          : 'No test cases are available for this suite.';
+      } catch (error) {
+        if (requestVersion !== loadVersion) {
+          return;
+        }
+        isLoadingCases = false;
+        caseList.replaceChildren();
+        const message = document.createElement('p');
+        message.className = 'loading-state';
+        message.textContent = `Unable to load manual test cases: ${error.message}`;
+        caseList.append(message);
+        caseCount.textContent = 'Unable to load cases';
+        statusLine.classList.add('error');
+        statusLine.textContent = error.message;
+        updateRunButtons();
+      }
+    }
+
+    async function runGeneration(framework) {
+      if (isGenerating || isLoadingCases || manualCases.length === 0 || frameworkSelect.value !== framework) {
+        return;
+      }
+
+      isGenerating = true;
+      const requestVersion = loadVersion;
+      seleniumSpinner.hidden = framework !== 'selenium';
+      playwrightSpinner.hidden = framework !== 'playwright';
+      updateRunButtons();
+      statusLine.classList.remove('error');
+      statusLine.textContent = 'Generating automation artifacts...';
+      scriptList.className = 'script-list';
+      scriptList.replaceChildren();
+      const loadingMessage = document.createElement('p');
+      loadingMessage.className = 'loading-state';
+      loadingMessage.textContent = 'Generating automation artifacts...';
+      scriptList.append(loadingMessage);
+
+      try {
+        const response = await fetch('/api/generate', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ framework })
+        });
+        const result = await response.json();
+        if (!response.ok) {
+          const error = new Error(result.error ?? 'Unable to generate automation artifacts.');
+          error.details = result.details;
+          throw error;
+        }
+        if (requestVersion !== loadVersion || frameworkSelect.value !== framework) {
+          return;
+        }
+        showGenerationResults(result);
+        statusLine.textContent = result.status;
+      } catch (error) {
+        if (requestVersion !== loadVersion || frameworkSelect.value !== framework) {
+          return;
+        }
+        showGenerationError(error);
+        statusLine.classList.add('error');
+        statusLine.textContent = `Generation failed: ${error.message}`;
+      } finally {
+        isGenerating = false;
+        seleniumSpinner.hidden = true;
+        playwrightSpinner.hidden = true;
+        updateRunButtons();
+      }
+    }
+
+    frameworkSelect.addEventListener('change', loadManualCases);
+    runSeleniumButton.addEventListener('click', () => runGeneration('selenium'));
+    runPlaywrightButton.addEventListener('click', () => runGeneration('playwright'));
+
+    showScriptsPlaceholder();
+    loadManualCases();
+  </script>
+</body>
+</html>
 
